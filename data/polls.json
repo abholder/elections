@@ -1,7 +1,7 @@
 {
  "source": "VoteHub (votehub.com)",
  "method": "Simple average: polls ending in the last 45 days, no internal or party-sponsored polls, one poll per pollster (latest; likely voters preferred).",
- "updated": "2026-11-28T18:53:16+00:00",
+ "updated": "2026-11-29T03:37:14+00:00",
  "races": {
   "ak-sen": {
    "count": 2,
@@ -87,7 +87,7 @@
    "count": 1,
    "from": "2026-10-14",
    "to": "2026-10-14",
-   "stale": false,
+   "stale": true,
    "avg": {
     "Kathy Castor": 48.0,
     "Mike Beltran": 43.0
@@ -230,13 +230,13 @@
    ]
   },
   "ks-sen": {
-   "count": 6,
-   "from": "2026-10-14",
+   "count": 5,
+   "from": "2026-10-26",
    "to": "2026-11-01",
    "stale": false,
    "avg": {
-    "Adam Hamilton": 49.4,
-    "Roger Marshall": 45.0
+    "Adam Hamilton": 49.9,
+    "Roger Marshall": 44.4
    },
    "polls": [
     {
@@ -293,28 +293,17 @@
       "Roger Marshall": 43.0,
       "Adam Hamilton": 52.0
      }
-    },
-    {
-     "pollster": "InsiderAdvantage",
-     "end": "2026-10-14",
-     "pop": "lv",
-     "n": 1200,
-     "url": "https://insideradvantage.com/insideradvantage-senate-surveys-texas-paxton-49-talarico-48-kansas-marshall-48-hamilton-47-maine-jackson-49-collins-47/",
-     "values": {
-      "Roger Marshall": 48.0,
-      "Adam Hamilton": 47.0
-     }
     }
    ]
   },
   "me-sen": {
-   "count": 8,
-   "from": "2026-10-14",
+   "count": 7,
+   "from": "2026-10-20",
    "to": "2026-11-01",
    "stale": false,
    "avg": {
-    "Troy Jackson": 50.2,
-    "Susan Collins": 46.0
+    "Troy Jackson": 50.4,
+    "Susan Collins": 45.9
    },
    "polls": [
     {
@@ -876,13 +865,13 @@
    ]
   },
   "tx-sen": {
-   "count": 13,
-   "from": "2026-10-14",
+   "count": 12,
+   "from": "2026-10-18",
    "to": "2026-11-01",
    "stale": false,
    "avg": {
-    "James Talarico": 49.3,
-    "Ken Paxton": 46.3
+    "James Talarico": 49.4,
+    "Ken Paxton": 46.1
    },
    "polls": [
     {
