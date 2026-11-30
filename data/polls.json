@@ -1,7 +1,7 @@
 {
  "source": "VoteHub (votehub.com)",
  "method": "Simple average: polls ending in the last 45 days, no internal or party-sponsored polls, one poll per pollster (latest; likely voters preferred).",
- "updated": "2026-11-29T19:11:40+00:00",
+ "updated": "2026-11-30T04:04:38+00:00",
  "races": {
   "ak-sen": {
    "count": 2,
@@ -107,13 +107,13 @@
    ]
   },
   "ga-sen": {
-   "count": 5,
-   "from": "2026-10-15",
+   "count": 4,
+   "from": "2026-10-17",
    "to": "2026-11-02",
    "stale": false,
    "avg": {
-    "Jon Ossoff": 52.4,
-    "Mike Collins": 43.4
+    "Jon Ossoff": 53.5,
+    "Mike Collins": 44.2
    },
    "polls": [
     {
@@ -158,17 +158,6 @@
      "values": {
       "Jon Ossoff": 51.8,
       "Mike Collins": 44.9
-     }
-    },
-    {
-     "pollster": "University of Georgia School of Public and International Affairs",
-     "end": "2026-10-15",
-     "pop": "lv",
-     "n": 1000,
-     "url": "https://www.ajc.com/politics/2026/10/ajc-poll-ossoff-leads-collins-in-georgias-us-senate-race/",
-     "values": {
-      "Jon Ossoff": 48.0,
-      "Mike Collins": 40.0
      }
     }
    ]
