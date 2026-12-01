@@ -1,16 +1,16 @@
 {
  "source": "VoteHub (votehub.com)",
  "method": "Simple average: polls ending in the last 45 days, no internal or party-sponsored polls, one poll per pollster (latest; likely voters preferred).",
- "updated": "2026-11-30T04:04:38+00:00",
+ "updated": "2026-12-01T00:02:20+00:00",
  "races": {
   "ak-sen": {
-   "count": 2,
-   "from": "2026-10-16",
+   "count": 1,
+   "from": "2026-10-30",
    "to": "2026-10-30",
    "stale": false,
    "avg": {
-    "Mary Peltola": 49.5,
-    "Dan Sullivan": 47.5
+    "Mary Peltola": 48.0,
+    "Dan Sullivan": 46.0
    },
    "polls": [
     {
@@ -22,17 +22,6 @@
      "values": {
       "Mary Peltola": 48.0,
       "Dan Sullivan": 46.0
-     }
-    },
-    {
-     "pollster": "Data for Progress",
-     "end": "2026-10-16",
-     "pop": "lv",
-     "n": 671,
-     "url": "https://www.dataforprogress.org/blog/2026/10/20/every-statewide-race-in-alaska-is-close-as-7-in-10-voters-worry-about-affording-gas-and-food",
-     "values": {
-      "Mary Peltola": 51.0,
-      "Dan Sullivan": 49.0
      }
     }
    ]
