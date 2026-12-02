@@ -1,7 +1,7 @@
 {
  "source": "VoteHub (votehub.com)",
  "method": "Simple average: polls ending in the last 45 days, no internal or party-sponsored polls, one poll per pollster (latest; likely voters preferred).",
- "updated": "2026-12-01T11:39:33+00:00",
+ "updated": "2026-12-02T08:54:44+00:00",
  "races": {
   "ak-sen": {
    "count": 1,
@@ -96,13 +96,13 @@
    ]
   },
   "ga-sen": {
-   "count": 4,
-   "from": "2026-10-17",
+   "count": 3,
+   "from": "2026-10-20",
    "to": "2026-11-02",
    "stale": false,
    "avg": {
-    "Jon Ossoff": 53.5,
-    "Mike Collins": 44.2
+    "Jon Ossoff": 54.0,
+    "Mike Collins": 44.0
    },
    "polls": [
     {
@@ -136,17 +136,6 @@
      "values": {
       "Jon Ossoff": 54.0,
       "Mike Collins": 46.0
-     }
-    },
-    {
-     "pollster": "Quantus Insights",
-     "end": "2026-10-17",
-     "pop": "lv",
-     "n": 755,
-     "url": "https://quantusinsights.org/polling/f/georgia-two-weeks-out-ossoff-ahead-down-ballot-near-even",
-     "values": {
-      "Jon Ossoff": 51.8,
-      "Mike Collins": 44.9
      }
     }
    ]
