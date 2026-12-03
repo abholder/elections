@@ -1,7 +1,7 @@
 {
  "source": "VoteHub (votehub.com)",
  "method": "Simple average: polls ending in the last 45 days, no internal or party-sponsored polls, one poll per pollster (latest; likely voters preferred).",
- "updated": "2026-12-02T18:05:34+00:00",
+ "updated": "2026-12-03T13:18:34+00:00",
  "races": {
   "ak-sen": {
    "count": 1,
@@ -342,13 +342,13 @@
    ]
   },
   "mi-sen": {
-   "count": 9,
-   "from": "2026-10-18",
+   "count": 8,
+   "from": "2026-10-19",
    "to": "2026-11-01",
    "stale": false,
    "avg": {
     "Abdul El-Sayed": 50.1,
-    "Mike Rogers": 44.7
+    "Mike Rogers": 44.3
    },
    "polls": [
     {
@@ -532,13 +532,13 @@
    ]
   },
   "ne-sen": {
-   "count": 2,
-   "from": "2026-10-18",
+   "count": 1,
+   "from": "2026-10-23",
    "to": "2026-10-23",
    "stale": false,
    "avg": {
-    "Dan Osborn": 46.5,
-    "Pete Ricketts": 48.5
+    "Dan Osborn": 46.0,
+    "Pete Ricketts": 47.0
    },
    "polls": [
     {
@@ -550,17 +550,6 @@
      "values": {
       "Pete Ricketts": 47.0,
       "Dan Osborn": 46.0
-     }
-    },
-    {
-     "pollster": "National Public Affairs",
-     "end": "2026-10-18",
-     "pop": "lv",
-     "n": 598,
-     "url": "https://backend.natpublicaffairs.com/media/NE_Tracker_R2_Trend_Memo_102226.7.pdf",
-     "values": {
-      "Pete Ricketts": 50.0,
-      "Dan Osborn": 47.0
      }
     }
    ]
@@ -657,13 +646,13 @@
    ]
   },
   "oh-sen": {
-   "count": 7,
-   "from": "2026-10-18",
+   "count": 6,
+   "from": "2026-10-19",
    "to": "2026-11-01",
    "stale": false,
    "avg": {
-    "Sherrod Brown": 48.5,
-    "Jon Husted": 44.9
+    "Sherrod Brown": 48.6,
+    "Jon Husted": 45.1
    },
    "polls": [
     {
@@ -832,13 +821,13 @@
    ]
   },
   "tx-sen": {
-   "count": 12,
-   "from": "2026-10-18",
+   "count": 10,
+   "from": "2026-10-19",
    "to": "2026-11-01",
    "stale": false,
    "avg": {
-    "James Talarico": 49.4,
-    "Ken Paxton": 46.1
+    "James Talarico": 49.3,
+    "Ken Paxton": 46.3
    },
    "polls": [
     {
