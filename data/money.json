@@ -1,8 +1,98 @@
 {
   "source": "Federal Election Commission (api.open.fec.gov)",
   "cycle": 2026,
-  "updated": "2026-12-03T22:02:57+00:00",
+  "updated": "2026-12-04T11:29:15+00:00",
   "candidates": {
+    "mi-sen|Mike Rogers": {
+      "fec_id": "S4MI00595",
+      "fec_name": "ROGERS, MICHAEL J",
+      "raised": 25541862.21,
+      "spent": 25183080.88,
+      "cash_on_hand": 614485.05,
+      "through": "2026-11-23",
+      "fetched_at": "2026-12-04T11:28:52+00:00"
+    },
+    "ne-sen|Dan Osborn": {
+      "fec_id": "S4NE00207",
+      "fec_name": "OSBORN, DAN",
+      "raised": 11029845.41,
+      "spent": 9139828.03,
+      "cash_on_hand": 1953183.3,
+      "through": "2026-11-23",
+      "fetched_at": "2026-12-04T11:28:53+00:00"
+    },
+    "ne-sen|Pete Ricketts": {
+      "fec_id": "S6NE00129",
+      "fec_name": "RICKETTS, PETE",
+      "raised": 15591169.87,
+      "spent": 15949702.83,
+      "cash_on_hand": 128436.15,
+      "through": "2026-11-23",
+      "fetched_at": "2026-12-04T11:28:53+00:00"
+    },
+    "nh-sen|Chris Pappas": {
+      "fec_id": "S6NH00141",
+      "fec_name": "PAPPAS, CHRIS",
+      "raised": 26373741.88,
+      "spent": 26645692.66,
+      "cash_on_hand": 135633.45,
+      "through": "2026-11-23",
+      "fetched_at": "2026-12-04T11:28:54+00:00"
+    },
+    "nh-sen|John E. Sununu": {
+      "fec_id": "S6NH00208",
+      "fec_name": "SUNUNU, JOHN E",
+      "raised": 6074374.93,
+      "spent": 5743735.2,
+      "cash_on_hand": 297499.0,
+      "through": "2026-11-23",
+      "fetched_at": "2026-12-04T11:28:55+00:00"
+    },
+    "nc-sen|Roy Cooper": {
+      "fec_id": "S6NC00407",
+      "fec_name": "COOPER, ROY",
+      "raised": 51963884.94,
+      "spent": 49239673.74,
+      "cash_on_hand": 2724211.2,
+      "through": "2026-11-23",
+      "fetched_at": "2026-12-04T11:28:56+00:00"
+    },
+    "nc-sen|Michael Whatley": {
+      "fec_id": "S6NC00415",
+      "fec_name": "WHATLEY, MICHAEL",
+      "raised": 14195260.49,
+      "spent": 13666029.47,
+      "cash_on_hand": 529231.02,
+      "through": "2026-11-23",
+      "fetched_at": "2026-12-04T11:28:56+00:00"
+    },
+    "ga-sen|Jon Ossoff": {
+      "fec_id": "S8GA00180",
+      "fec_name": "OSSOFF, T. JONATHAN",
+      "raised": 144547715.43,
+      "spent": 146498663.74,
+      "cash_on_hand": 2380785.18,
+      "through": "2026-11-23",
+      "fetched_at": "2026-12-04T11:28:57+00:00"
+    },
+    "ga-sen|Mike Collins": {
+      "fec_id": "S6GA00390",
+      "fec_name": "COLLINS, MICHAEL A JR",
+      "raised": 10696870.73,
+      "spent": 10194301.11,
+      "cash_on_hand": 1105740.16,
+      "through": "2026-11-23",
+      "fetched_at": "2026-12-04T11:28:58+00:00"
+    },
+    "mn-sen|Peggy Flanagan": {
+      "fec_id": "S6MN00440",
+      "fec_name": "FLANAGAN, MARGARET",
+      "raised": 13248621.71,
+      "spent": 13057615.0,
+      "cash_on_hand": 191006.71,
+      "through": "2026-11-23",
+      "fetched_at": "2026-12-04T11:28:59+00:00"
+    },
     "mo-06|Andy Maidment": {
       "fec_id": "H2MO06269",
       "fec_name": "MAIDMENT, EDWARD A. (ANDY)",
@@ -364,78 +454,6 @@
       "through": "2026-10-14",
       "fetched_at": "2026-12-02T08:54:20+00:00"
     },
-    "ne-sen|Pete Ricketts": {
-      "fec_id": "S6NE00129",
-      "fec_name": "RICKETTS, PETE",
-      "raised": 14546959.4,
-      "spent": 13815789.54,
-      "cash_on_hand": 1218138.97,
-      "through": "2026-10-14",
-      "fetched_at": "2026-12-01T11:39:02+00:00"
-    },
-    "nh-sen|Chris Pappas": {
-      "fec_id": "S6NH00141",
-      "fec_name": "PAPPAS, CHRIS",
-      "raised": 23703648.39,
-      "spent": 22126866.8,
-      "cash_on_hand": 1984365.82,
-      "through": "2026-10-14",
-      "fetched_at": "2026-12-01T11:39:03+00:00"
-    },
-    "nh-sen|John E. Sununu": {
-      "fec_id": "S6NH00208",
-      "fec_name": "SUNUNU, JOHN E",
-      "raised": 5681528.08,
-      "spent": 3936990.86,
-      "cash_on_hand": 1711396.49,
-      "through": "2026-10-14",
-      "fetched_at": "2026-12-01T11:39:04+00:00"
-    },
-    "nc-sen|Roy Cooper": {
-      "fec_id": "S6NC00407",
-      "fec_name": "COOPER, ROY",
-      "raised": 49585341.29,
-      "spent": 40496481.72,
-      "cash_on_hand": 9088859.57,
-      "through": "2026-10-14",
-      "fetched_at": "2026-12-01T11:39:04+00:00"
-    },
-    "nc-sen|Michael Whatley": {
-      "fec_id": "S6NC00415",
-      "fec_name": "WHATLEY, MICHAEL",
-      "raised": 13668467.53,
-      "spent": 12766229.48,
-      "cash_on_hand": 902238.05,
-      "through": "2026-10-14",
-      "fetched_at": "2026-12-01T11:39:05+00:00"
-    },
-    "ga-sen|Jon Ossoff": {
-      "fec_id": "S8GA00180",
-      "fec_name": "OSSOFF, T. JONATHAN",
-      "raised": 136610982.33,
-      "spent": 125808379.9,
-      "cash_on_hand": 15134335.92,
-      "through": "2026-10-14",
-      "fetched_at": "2026-12-01T11:39:06+00:00"
-    },
-    "ga-sen|Mike Collins": {
-      "fec_id": "S6GA00390",
-      "fec_name": "COLLINS, MICHAEL A JR",
-      "raised": 10687028.31,
-      "spent": 10178765.75,
-      "cash_on_hand": 1111433.1,
-      "through": "2026-10-14",
-      "fetched_at": "2026-12-01T11:39:07+00:00"
-    },
-    "mn-sen|Peggy Flanagan": {
-      "fec_id": "S6MN00440",
-      "fec_name": "FLANAGAN, MARGARET",
-      "raised": 11563963.37,
-      "spent": 10570749.3,
-      "cash_on_hand": 993214.07,
-      "through": "2026-10-14",
-      "fetched_at": "2026-12-01T11:39:08+00:00"
-    },
     "mn-sen|Michele Tafoya": {
       "fec_id": "S6MN00556",
       "fec_name": "TAFOYA, MICHELE",
@@ -453,24 +471,6 @@
       "cash_on_hand": 206045.34,
       "through": "2026-10-14",
       "fetched_at": "2026-12-01T11:39:09+00:00"
-    },
-    "mi-sen|Mike Rogers": {
-      "fec_id": "S4MI00595",
-      "fec_name": "ROGERS, MICHAEL J",
-      "raised": 23016438.64,
-      "spent": 19369636.6,
-      "cash_on_hand": 3902505.76,
-      "through": "2026-10-22",
-      "fetched_at": "2026-12-01T00:01:56+00:00"
-    },
-    "ne-sen|Dan Osborn": {
-      "fec_id": "S4NE00207",
-      "fec_name": "OSBORN, DAN",
-      "raised": 11029845.41,
-      "spent": 9139828.03,
-      "cash_on_hand": 1953183.3,
-      "through": "2026-11-23",
-      "fetched_at": "2026-12-01T00:01:56+00:00"
     }
   },
   "problems": [

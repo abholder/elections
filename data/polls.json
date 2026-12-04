@@ -1,7 +1,7 @@
 {
  "source": "VoteHub (votehub.com)",
  "method": "Simple average: polls ending in the last 45 days, no internal or party-sponsored polls, one poll per pollster (latest; likely voters preferred).",
- "updated": "2026-12-03T22:03:05+00:00",
+ "updated": "2026-12-04T11:29:24+00:00",
  "races": {
   "ak-sen": {
    "count": 1,
@@ -342,13 +342,13 @@
    ]
   },
   "mi-sen": {
-   "count": 8,
-   "from": "2026-10-19",
+   "count": 7,
+   "from": "2026-10-22",
    "to": "2026-11-01",
    "stale": false,
    "avg": {
-    "Abdul El-Sayed": 50.1,
-    "Mike Rogers": 44.3
+    "Abdul El-Sayed": 50.4,
+    "Mike Rogers": 44.2
    },
    "polls": [
     {
@@ -555,13 +555,13 @@
    ]
   },
   "nh-sen": {
-   "count": 3,
-   "from": "2026-10-19",
+   "count": 2,
+   "from": "2026-10-20",
    "to": "2026-10-31",
    "stale": false,
    "avg": {
-    "Chris Pappas": 50.7,
-    "John E. Sununu": 42.0
+    "Chris Pappas": 52.0,
+    "John E. Sununu": 42.5
    },
    "polls": [
     {
@@ -584,17 +584,6 @@
      "values": {
       "Chris Pappas": 50.0,
       "John E. Sununu": 43.0
-     }
-    },
-    {
-     "pollster": "University of Massachusetts Lowell Center for Public Opinion/YouGov",
-     "end": "2026-10-19",
-     "pop": "lv",
-     "n": 600,
-     "url": "https://www.uml.edu/news/press-releases/2026/102826-new-england-polls.aspx",
-     "values": {
-      "Chris Pappas": 48.0,
-      "John E. Sununu": 41.0
      }
     }
    ]
@@ -646,13 +635,13 @@
    ]
   },
   "oh-sen": {
-   "count": 6,
-   "from": "2026-10-19",
+   "count": 5,
+   "from": "2026-10-20",
    "to": "2026-11-01",
    "stale": false,
    "avg": {
-    "Sherrod Brown": 48.6,
-    "Jon Husted": 45.1
+    "Sherrod Brown": 47.9,
+    "Jon Husted": 44.7
    },
    "polls": [
     {
@@ -708,17 +697,6 @@
      "values": {
       "Sherrod Brown": 47.5,
       "Jon Husted": 43.6
-     }
-    },
-    {
-     "pollster": "Beacon Research/Shaw & Co. Research",
-     "end": "2026-10-19",
-     "pop": "lv",
-     "n": 1592,
-     "url": "https://www.foxnews.com/politics/fox-news-poll-gender-gap-pocketbook-pain-shape-ohio-senate-race",
-     "values": {
-      "Sherrod Brown": 52.0,
-      "Jon Husted": 47.0
      }
     }
    ]
@@ -801,7 +779,7 @@
    "count": 1,
    "from": "2026-10-19",
    "to": "2026-10-19",
-   "stale": false,
+   "stale": true,
    "avg": {
     "Vicente Gonzalez": 50.0,
     "Eric Flores": 43.0
@@ -821,13 +799,13 @@
    ]
   },
   "tx-sen": {
-   "count": 10,
-   "from": "2026-10-19",
+   "count": 8,
+   "from": "2026-10-20",
    "to": "2026-11-01",
    "stale": false,
    "avg": {
-    "James Talarico": 49.3,
-    "Ken Paxton": 46.3
+    "James Talarico": 49.5,
+    "Ken Paxton": 46.0
    },
    "polls": [
     {
