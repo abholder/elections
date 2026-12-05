@@ -1,8 +1,94 @@
 {
   "source": "Federal Election Commission (api.open.fec.gov)",
   "cycle": 2026,
-  "updated": "2026-12-05T04:11:31+00:00",
+  "updated": "2026-12-05T19:13:20+00:00",
   "candidates": {
+    "va-02|Elaine Luria": {
+      "fec_id": "H6VA02198",
+      "fec_name": "LURIA, ELAINE",
+      "raised": 9035091.77,
+      "spent": 8898529.79,
+      "cash_on_hand": 136561.98,
+      "through": "2026-11-23",
+      "fetched_at": "2026-12-05T19:12:56+00:00"
+    },
+    "va-02|Jen Kiggans": {
+      "fec_id": "H2VA02064",
+      "fec_name": "KIGGANS, JENNIFER",
+      "raised": 8130028.45,
+      "spent": 8106905.52,
+      "cash_on_hand": 68600.33,
+      "through": "2026-11-23",
+      "fetched_at": "2026-12-05T19:12:57+00:00"
+    },
+    "wa-03|Marie Gluesenkamp Perez": {
+      "fec_id": "H2WA03217",
+      "fec_name": "GLUESENKAMP PEREZ, MARIE",
+      "raised": 10989525.36,
+      "spent": 10943567.91,
+      "cash_on_hand": 72417.82,
+      "through": "2026-11-23",
+      "fetched_at": "2026-12-05T19:12:58+00:00"
+    },
+    "wa-03|John Braun": {
+      "fec_id": "H6WA03275",
+      "fec_name": "BRAUN, JOHN",
+      "raised": 3568994.99,
+      "spent": 3539200.28,
+      "cash_on_hand": 29794.71,
+      "through": "2026-11-23",
+      "fetched_at": "2026-12-05T19:12:58+00:00"
+    },
+    "tx-sen|James Talarico": {
+      "fec_id": "S6TX00479",
+      "fec_name": "TALARICO, JAMES",
+      "raised": 173348831.8,
+      "spent": 169341178.08,
+      "cash_on_hand": 4007653.72,
+      "through": "2026-11-23",
+      "fetched_at": "2026-12-05T19:12:59+00:00"
+    },
+    "mo-05|Emanuel Cleaver": {
+      "fec_id": "H4MO05234",
+      "fec_name": "CLEAVER II, EMANUEL",
+      "raised": 1967459.6,
+      "spent": 2066944.65,
+      "cash_on_hand": 790141.77,
+      "through": "2026-11-23",
+      "fetched_at": "2026-12-05T19:13:00+00:00"
+    },
+    "mo-05|Rick Brattin": {
+      "fec_id": "H2MO04199",
+      "fec_name": "BRATTIN, RICHARD",
+      "raised": 466109.1,
+      "spent": 466050.4,
+      "cash_on_hand": 58.7,
+      "through": "2026-11-23",
+      "fetched_at": "2026-12-05T19:13:01+00:00"
+    },
+    "mo-05|Randy Langkraehr": {
+      "fec_id": "H6MO05197",
+      "fec_name": "LANGKRAEHR, RANDALL DAVID (RANDY)",
+      "fetched_at": "2026-12-05T19:13:02+00:00"
+    },
+    "tx-sen|Ken Paxton": {
+      "fec_id": "S6TX00388",
+      "fec_name": "PAXTON, WARREN KENNETH JR.",
+      "raised": 25937308.04,
+      "spent": 25553181.39,
+      "cash_on_hand": 384126.65,
+      "through": "2026-11-23",
+      "fetched_at": "2026-12-05T19:13:03+00:00"
+    },
+    "mo-06|Josh Smead": {
+      "fec_id": "H6MO06260",
+      "fec_name": "SMEAD, JOSH",
+      "raised": 174275.87,
+      "spent": 156961.53,
+      "cash_on_hand": 17314.34,
+      "through": "2026-11-23",
+      "fetched_at": "2026-12-05T19:13:04+00:00"
+    },
     "ny-17|Mike Lawler": {
       "fec_id": "H2NY17162",
       "fec_name": "LAWLER, MICHAEL VINCENT",
@@ -364,74 +450,6 @@
       "through": "2026-10-14",
       "fetched_at": "2026-12-03T22:02:41+00:00"
     },
-    "wa-03|Marie Gluesenkamp Perez": {
-      "fec_id": "H2WA03217",
-      "fec_name": "GLUESENKAMP PEREZ, MARIE",
-      "raised": 9472266.66,
-      "spent": 9264207.1,
-      "cash_on_hand": 234519.93,
-      "through": "2026-10-14",
-      "fetched_at": "2026-12-03T13:18:04+00:00"
-    },
-    "wa-03|John Braun": {
-      "fec_id": "H6WA03275",
-      "fec_name": "BRAUN, JOHN",
-      "raised": 3311756.42,
-      "spent": 2639837.28,
-      "cash_on_hand": 671919.14,
-      "through": "2026-10-14",
-      "fetched_at": "2026-12-03T13:18:05+00:00"
-    },
-    "tx-sen|James Talarico": {
-      "fec_id": "S6TX00479",
-      "fec_name": "TALARICO, JAMES",
-      "raised": 146349912.38,
-      "spent": 136427054.98,
-      "cash_on_hand": 9922857.4,
-      "through": "2026-10-14",
-      "fetched_at": "2026-12-03T13:18:06+00:00"
-    },
-    "mo-05|Emanuel Cleaver": {
-      "fec_id": "H4MO05234",
-      "fec_name": "CLEAVER II, EMANUEL",
-      "raised": 1766864.4,
-      "spent": 1773542.92,
-      "cash_on_hand": 882948.3,
-      "through": "2026-10-14",
-      "fetched_at": "2026-12-03T13:18:07+00:00"
-    },
-    "mo-05|Rick Brattin": {
-      "fec_id": "H2MO04199",
-      "fec_name": "BRATTIN, RICHARD",
-      "raised": 457467.1,
-      "spent": 457107.77,
-      "cash_on_hand": 359.33,
-      "through": "2026-10-14",
-      "fetched_at": "2026-12-03T13:18:07+00:00"
-    },
-    "mo-05|Randy Langkraehr": {
-      "fec_id": "H6MO05197",
-      "fec_name": "LANGKRAEHR, RANDALL DAVID (RANDY)",
-      "fetched_at": "2026-12-03T13:18:08+00:00"
-    },
-    "tx-sen|Ken Paxton": {
-      "fec_id": "S6TX00388",
-      "fec_name": "PAXTON, WARREN KENNETH JR.",
-      "raised": 22327473.92,
-      "spent": 17543065.62,
-      "cash_on_hand": 4784408.3,
-      "through": "2026-10-14",
-      "fetched_at": "2026-12-03T13:18:09+00:00"
-    },
-    "mo-06|Josh Smead": {
-      "fec_id": "H6MO06260",
-      "fec_name": "SMEAD, JOSH",
-      "raised": 145752.57,
-      "spent": 110551.76,
-      "cash_on_hand": 35200.81,
-      "through": "2026-10-14",
-      "fetched_at": "2026-12-03T13:18:10+00:00"
-    },
     "mo-06|Chris Stigall": {
       "fec_id": "H6MO06310",
       "fec_name": "STIGALL, CHRIS",
@@ -449,24 +467,6 @@
       "cash_on_hand": 1596870.56,
       "through": "2026-10-14",
       "fetched_at": "2026-12-03T13:18:11+00:00"
-    },
-    "va-02|Elaine Luria": {
-      "fec_id": "H6VA02198",
-      "fec_name": "LURIA, ELAINE",
-      "raised": 8044063.94,
-      "spent": 7565201.72,
-      "cash_on_hand": 478862.22,
-      "through": "2026-10-14",
-      "fetched_at": "2026-12-02T18:05:09+00:00"
-    },
-    "va-02|Jen Kiggans": {
-      "fec_id": "H2VA02064",
-      "fec_name": "KIGGANS, JENNIFER",
-      "raised": 7589812.06,
-      "spent": 6342881.09,
-      "cash_on_hand": 1292408.37,
-      "through": "2026-10-14",
-      "fetched_at": "2026-12-02T18:05:10+00:00"
     }
   },
   "problems": [
