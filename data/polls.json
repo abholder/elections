@@ -1,7 +1,7 @@
 {
  "source": "VoteHub (votehub.com)",
  "method": "Simple average: polls ending in the last 45 days, no internal or party-sponsored polls, one poll per pollster (latest; likely voters preferred).",
- "updated": "2026-12-06T19:14:59+00:00",
+ "updated": "2026-12-07T04:08:01+00:00",
  "races": {
   "ak-sen": {
    "count": 1,
@@ -130,13 +130,13 @@
    ]
   },
   "ia-sen": {
-   "count": 4,
-   "from": "2026-10-22",
+   "count": 3,
+   "from": "2026-10-23",
    "to": "2026-11-01",
    "stale": false,
    "avg": {
-    "Josh Turek": 46.0,
-    "Ashley Hinson": 46.2
+    "Josh Turek": 46.3,
+    "Ashley Hinson": 46.0
    },
    "polls": [
     {
@@ -170,17 +170,6 @@
      "values": {
       "Josh Turek": 45.0,
       "Ashley Hinson": 43.0
-     }
-    },
-    {
-     "pollster": "InsiderAdvantage",
-     "end": "2026-10-22",
-     "pop": "lv",
-     "n": 1200,
-     "url": "https://insideradvantage.com/insideradvantage-senate-surveys-mi-el-sayed-47-rogers-46-ia-hinson-47-turek-45-oh-brown-47-husted-44/",
-     "values": {
-      "Ashley Hinson": 47.0,
-      "Josh Turek": 45.0
      }
     }
    ]
@@ -331,13 +320,13 @@
    ]
   },
   "mi-sen": {
-   "count": 7,
-   "from": "2026-10-22",
+   "count": 5,
+   "from": "2026-10-23",
    "to": "2026-11-01",
    "stale": false,
    "avg": {
-    "Abdul El-Sayed": 50.4,
-    "Mike Rogers": 44.2
+    "Abdul El-Sayed": 50.9,
+    "Mike Rogers": 43.6
    },
    "polls": [
     {
@@ -393,17 +382,6 @@
      "values": {
       "Abdul El-Sayed": 50.5,
       "Mike Rogers": 43.1
-     }
-    },
-    {
-     "pollster": "InsiderAdvantage",
-     "end": "2026-10-22",
-     "pop": "lv",
-     "n": 1200,
-     "url": "https://insideradvantage.com/insideradvantage-senate-surveys-mi-el-sayed-47-rogers-46-ia-hinson-47-turek-45-oh-brown-47-husted-44/",
-     "values": {
-      "Abdul El-Sayed": 47.0,
-      "Mike Rogers": 46.0
      }
     }
    ]
@@ -580,13 +558,13 @@
    ]
   },
   "oh-sen": {
-   "count": 4,
-   "from": "2026-10-22",
+   "count": 3,
+   "from": "2026-10-23",
    "to": "2026-11-01",
    "stale": false,
    "avg": {
-    "Sherrod Brown": 48.0,
-    "Jon Husted": 45.0
+    "Sherrod Brown": 48.3,
+    "Jon Husted": 45.3
    },
    "polls": [
     {
@@ -620,17 +598,6 @@
      "values": {
       "Sherrod Brown": 47.0,
       "Jon Husted": 47.0
-     }
-    },
-    {
-     "pollster": "InsiderAdvantage",
-     "end": "2026-10-22",
-     "pop": "lv",
-     "n": 1200,
-     "url": "https://insideradvantage.com/insideradvantage-senate-surveys-mi-el-sayed-47-rogers-46-ia-hinson-47-turek-45-oh-brown-47-husted-44/",
-     "values": {
-      "Sherrod Brown": 47.0,
-      "Jon Husted": 44.0
      }
     }
    ]
