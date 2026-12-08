@@ -1,7 +1,7 @@
 {
  "source": "VoteHub (votehub.com)",
  "method": "Simple average: polls ending in the last 45 days, no internal or party-sponsored polls, one poll per pollster (latest; likely voters preferred).",
- "updated": "2026-12-07T04:08:01+00:00",
+ "updated": "2026-12-08T00:29:04+00:00",
  "races": {
   "ak-sen": {
    "count": 1,
@@ -96,13 +96,13 @@
    ]
   },
   "ga-sen": {
-   "count": 2,
-   "from": "2026-10-23",
+   "count": 1,
+   "from": "2026-11-02",
    "to": "2026-11-02",
    "stale": false,
    "avg": {
-    "Jon Ossoff": 54.0,
-    "Mike Collins": 43.0
+    "Jon Ossoff": 53.0,
+    "Mike Collins": 46.0
    },
    "polls": [
     {
@@ -115,28 +115,17 @@
       "Jon Ossoff": 53.0,
       "Mike Collins": 46.0
      }
-    },
-    {
-     "pollster": "Echelon Insights",
-     "end": "2026-10-23",
-     "pop": "lv",
-     "n": 508,
-     "url": "https://netchoice.org/netchoice-echelon-insights-poll-voters-rank-ai-regulation-far-behind-cost-of-living-want-one-national-ai-standard/",
-     "values": {
-      "Jon Ossoff": 55.0,
-      "Mike Collins": 40.0
-     }
     }
    ]
   },
   "ia-sen": {
-   "count": 3,
-   "from": "2026-10-23",
+   "count": 2,
+   "from": "2026-10-31",
    "to": "2026-11-01",
    "stale": false,
    "avg": {
-    "Josh Turek": 46.3,
-    "Ashley Hinson": 46.0
+    "Josh Turek": 47.0,
+    "Ashley Hinson": 47.5
    },
    "polls": [
     {
@@ -159,17 +148,6 @@
      "values": {
       "Ashley Hinson": 48.0,
       "Josh Turek": 46.0
-     }
-    },
-    {
-     "pollster": "Echelon Insights",
-     "end": "2026-10-23",
-     "pop": "lv",
-     "n": 403,
-     "url": "https://netchoice.org/netchoice-echelon-insights-poll-voters-rank-ai-regulation-far-behind-cost-of-living-want-one-national-ai-standard/",
-     "values": {
-      "Josh Turek": 45.0,
-      "Ashley Hinson": 43.0
      }
     }
    ]
@@ -242,13 +220,13 @@
    ]
   },
   "me-sen": {
-   "count": 6,
-   "from": "2026-10-23",
+   "count": 5,
+   "from": "2026-10-25",
    "to": "2026-11-01",
    "stale": false,
    "avg": {
-    "Troy Jackson": 50.7,
-    "Susan Collins": 45.3
+    "Troy Jackson": 50.6,
+    "Susan Collins": 45.6
    },
    "polls": [
     {
@@ -305,28 +283,17 @@
       "Troy Jackson": 49.0,
       "Susan Collins": 47.0
      }
-    },
-    {
-     "pollster": "Echelon Insights",
-     "end": "2026-10-23",
-     "pop": "lv",
-     "n": 413,
-     "url": "https://netchoice.org/netchoice-echelon-insights-poll-voters-rank-ai-regulation-far-behind-cost-of-living-want-one-national-ai-standard/",
-     "values": {
-      "Troy Jackson": 51.0,
-      "Susan Collins": 44.0
-     }
     }
    ]
   },
   "mi-sen": {
-   "count": 5,
-   "from": "2026-10-23",
+   "count": 4,
+   "from": "2026-10-27",
    "to": "2026-11-01",
    "stale": false,
    "avg": {
-    "Abdul El-Sayed": 50.9,
-    "Mike Rogers": 43.6
+    "Abdul El-Sayed": 51.0,
+    "Mike Rogers": 43.8
    },
    "polls": [
     {
@@ -371,17 +338,6 @@
      "values": {
       "Abdul El-Sayed": 49.0,
       "Mike Rogers": 42.0
-     }
-    },
-    {
-     "pollster": "Michigan State University Department of Political Science/Verasight",
-     "end": "2026-10-23",
-     "pop": "lv",
-     "n": 1383,
-     "url": "https://polisci.msu.edu/news-events/news/smidt-poll102926.html",
-     "values": {
-      "Abdul El-Sayed": 50.5,
-      "Mike Rogers": 43.1
      }
     }
    ]
@@ -466,13 +422,13 @@
    ]
   },
   "ne-sen": {
-   "count": 1,
-   "from": "2026-10-23",
+   "count": 2,
+   "from": "2026-10-18",
    "to": "2026-10-23",
-   "stale": false,
+   "stale": true,
    "avg": {
-    "Dan Osborn": 46.0,
-    "Pete Ricketts": 47.0
+    "Dan Osborn": 46.5,
+    "Pete Ricketts": 48.5
    },
    "polls": [
     {
@@ -484,6 +440,17 @@
      "values": {
       "Pete Ricketts": 47.0,
       "Dan Osborn": 46.0
+     }
+    },
+    {
+     "pollster": "National Public Affairs",
+     "end": "2026-10-18",
+     "pop": "lv",
+     "n": 598,
+     "url": "https://backend.natpublicaffairs.com/media/NE_Tracker_R2_Trend_Memo_102226.7.pdf",
+     "values": {
+      "Pete Ricketts": 50.0,
+      "Dan Osborn": 47.0
      }
     }
    ]
@@ -558,13 +525,13 @@
    ]
   },
   "oh-sen": {
-   "count": 3,
-   "from": "2026-10-23",
+   "count": 2,
+   "from": "2026-11-01",
    "to": "2026-11-01",
    "stale": false,
    "avg": {
-    "Sherrod Brown": 48.3,
-    "Jon Husted": 45.3
+    "Sherrod Brown": 49.0,
+    "Jon Husted": 44.5
    },
    "polls": [
     {
@@ -587,17 +554,6 @@
      "values": {
       "Sherrod Brown": 49.0,
       "Jon Husted": 45.0
-     }
-    },
-    {
-     "pollster": "Echelon Insights",
-     "end": "2026-10-23",
-     "pop": "lv",
-     "n": 508,
-     "url": "https://netchoice.org/netchoice-echelon-insights-poll-voters-rank-ai-regulation-far-behind-cost-of-living-want-one-national-ai-standard/",
-     "values": {
-      "Sherrod Brown": 47.0,
-      "Jon Husted": 47.0
      }
     }
    ]
