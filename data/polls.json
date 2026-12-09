@@ -1,7 +1,7 @@
 {
  "source": "VoteHub (votehub.com)",
  "method": "Simple average: polls ending in the last 45 days, no internal or party-sponsored polls, one poll per pollster (latest; likely voters preferred).",
- "updated": "2026-12-08T22:20:50+00:00",
+ "updated": "2026-12-09T07:35:20+00:00",
  "races": {
   "ak-sen": {
    "count": 1,
@@ -582,15 +582,15 @@
    ]
   },
   "sc-sen": {
-   "count": 3,
-   "from": "2026-10-24",
+   "count": 2,
+   "from": "2026-10-25",
    "to": "2026-10-30",
    "stale": false,
    "avg": {
-    "Annie Andrews": 46.4,
-    "Darline Graham": 47.5,
+    "Annie Andrews": 46.1,
+    "Darline Graham": 45.8,
     "Mark Hackett": 1.0,
-    "Kasie Whitener": 1.5
+    "Kasie Whitener": 2.0
    },
    "polls": [
     {
@@ -614,19 +614,6 @@
       "Darline Graham": 47.0,
       "Annie Andrews": 46.0,
       "Kasie Whitener": 2.0,
-      "Mark Hackett": 1.0
-     }
-    },
-    {
-     "pollster": "East Carolina University",
-     "end": "2026-10-24",
-     "pop": "lv",
-     "n": 955,
-     "url": "https://surveyresearch-ecu.reportablenews.com/pr/ecu-poll-finds-graham-leading-andrews-by-four-points",
-     "values": {
-      "Darline Graham": 51.0,
-      "Annie Andrews": 47.0,
-      "Kasie Whitener": 1.0,
       "Mark Hackett": 1.0
      }
     }
