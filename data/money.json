@@ -1,8 +1,98 @@
 {
   "source": "Federal Election Commission (api.open.fec.gov)",
   "cycle": 2026,
-  "updated": "2026-12-10T01:27:33+00:00",
+  "updated": "2026-12-10T11:11:50+00:00",
   "candidates": {
+    "fl-14|Mike Beltran": {
+      "fec_id": "H6FL14237",
+      "fec_name": "BELTRAN, MIKE",
+      "raised": 3162318.05,
+      "spent": 1568687.33,
+      "cash_on_hand": 1593630.72,
+      "through": "2026-11-23",
+      "fetched_at": "2026-12-10T11:11:26+00:00"
+    },
+    "mi-10|Christina Hines": {
+      "fec_id": "H6MI10276",
+      "fec_name": "HINES, CHRISTINA",
+      "raised": 4807874.6,
+      "spent": 4719063.75,
+      "cash_on_hand": 88810.85,
+      "through": "2026-11-23",
+      "fetched_at": "2026-12-10T11:11:27+00:00"
+    },
+    "mi-10|Michael Bouchard": {
+      "fec_id": "H6MI10359",
+      "fec_name": "BOUCHARD, MICHAEL",
+      "raised": 3317914.41,
+      "spent": 3174706.7,
+      "cash_on_hand": 143207.71,
+      "through": "2026-11-23",
+      "fetched_at": "2026-12-10T11:11:28+00:00"
+    },
+    "ny-17|Cait Conley": {
+      "fec_id": "H6NY17171",
+      "fec_name": "CONLEY, CAIT",
+      "raised": 12062498.6,
+      "spent": 11921772.92,
+      "cash_on_hand": 140725.68,
+      "through": "2026-11-23",
+      "fetched_at": "2026-12-10T11:11:29+00:00"
+    },
+    "ny-17|Mike Lawler": {
+      "fec_id": "H2NY17162",
+      "fec_name": "LAWLER, MICHAEL VINCENT",
+      "raised": 11145981.43,
+      "spent": 10838114.11,
+      "cash_on_hand": 477235.84,
+      "through": "2026-11-23",
+      "fetched_at": "2026-12-10T11:11:30+00:00"
+    },
+    "sc-sen|Annie Andrews": {
+      "fec_id": "S6SC04239",
+      "fec_name": "ANDREWS, ANNIE",
+      "raised": 30420493.68,
+      "spent": 30227256.14,
+      "cash_on_hand": 193237.54,
+      "through": "2026-11-23",
+      "fetched_at": "2026-12-10T11:11:30+00:00"
+    },
+    "oh-07|Brian Poindexter": {
+      "fec_id": "H6OH07168",
+      "fec_name": "POINDEXTER, BRIAN",
+      "raised": 4312089.78,
+      "spent": 4252309.19,
+      "cash_on_hand": 59780.59,
+      "through": "2026-11-23",
+      "fetched_at": "2026-12-10T11:11:31+00:00"
+    },
+    "sc-sen|Darline Graham": {
+      "fec_id": "S6SC04437",
+      "fec_name": "GRAHAM, DARLINE",
+      "raised": 3177680.4,
+      "spent": 3008518.46,
+      "cash_on_hand": 169161.94,
+      "through": "2026-11-23",
+      "fetched_at": "2026-12-10T11:11:32+00:00"
+    },
+    "oh-07|Max Miller": {
+      "fec_id": "H2OH16051",
+      "fec_name": "MILLER, MAX",
+      "raised": 3670849.82,
+      "spent": 3795382.61,
+      "cash_on_hand": 49996.6,
+      "through": "2026-11-23",
+      "fetched_at": "2026-12-10T11:11:33+00:00"
+    },
+    "sc-sen|Kasie Whitener": {
+      "fec_id": "S6SC04247",
+      "fec_name": "WHITENER, KASIE DR.",
+      "raised": 27614.81,
+      "spent": 21833.35,
+      "cash_on_hand": 5781.46,
+      "through": "2026-10-14",
+      "fetched_at": "2026-12-10T11:11:34+00:00"
+    },
     "nc-sen|Michael Whatley": {
       "fec_id": "S6NC00415",
       "fec_name": "WHATLEY, MICHAEL",
@@ -360,78 +450,6 @@
       "fec_name": "LANGKRAEHR, RANDALL DAVID (RANDY)",
       "fetched_at": "2026-12-08T08:05:48+00:00"
     },
-    "mi-10|Michael Bouchard": {
-      "fec_id": "H6MI10359",
-      "fec_name": "BOUCHARD, MICHAEL",
-      "raised": 3317914.41,
-      "spent": 3174706.7,
-      "cash_on_hand": 143207.71,
-      "through": "2026-11-23",
-      "fetched_at": "2026-12-08T00:28:32+00:00"
-    },
-    "ny-17|Cait Conley": {
-      "fec_id": "H6NY17171",
-      "fec_name": "CONLEY, CAIT",
-      "raised": 12062498.6,
-      "spent": 11921772.92,
-      "cash_on_hand": 140725.68,
-      "through": "2026-11-23",
-      "fetched_at": "2026-12-08T00:28:33+00:00"
-    },
-    "ny-17|Mike Lawler": {
-      "fec_id": "H2NY17162",
-      "fec_name": "LAWLER, MICHAEL VINCENT",
-      "raised": 11145981.43,
-      "spent": 10838114.11,
-      "cash_on_hand": 477235.84,
-      "through": "2026-11-23",
-      "fetched_at": "2026-12-08T00:28:34+00:00"
-    },
-    "sc-sen|Annie Andrews": {
-      "fec_id": "S6SC04239",
-      "fec_name": "ANDREWS, ANNIE",
-      "raised": 30420493.68,
-      "spent": 30227256.14,
-      "cash_on_hand": 193237.54,
-      "through": "2026-11-23",
-      "fetched_at": "2026-12-08T00:28:35+00:00"
-    },
-    "oh-07|Brian Poindexter": {
-      "fec_id": "H6OH07168",
-      "fec_name": "POINDEXTER, BRIAN",
-      "raised": 4312089.78,
-      "spent": 4252309.19,
-      "cash_on_hand": 59780.59,
-      "through": "2026-11-23",
-      "fetched_at": "2026-12-08T00:28:36+00:00"
-    },
-    "sc-sen|Darline Graham": {
-      "fec_id": "S6SC04437",
-      "fec_name": "GRAHAM, DARLINE",
-      "raised": 3177680.4,
-      "spent": 3008518.46,
-      "cash_on_hand": 169161.94,
-      "through": "2026-11-23",
-      "fetched_at": "2026-12-08T00:28:37+00:00"
-    },
-    "oh-07|Max Miller": {
-      "fec_id": "H2OH16051",
-      "fec_name": "MILLER, MAX",
-      "raised": 3670849.82,
-      "spent": 3795382.61,
-      "cash_on_hand": 49996.6,
-      "through": "2026-11-23",
-      "fetched_at": "2026-12-08T00:28:38+00:00"
-    },
-    "sc-sen|Kasie Whitener": {
-      "fec_id": "S6SC04247",
-      "fec_name": "WHITENER, KASIE DR.",
-      "raised": 27614.81,
-      "spent": 21833.35,
-      "cash_on_hand": 5781.46,
-      "through": "2026-10-14",
-      "fetched_at": "2026-12-08T00:28:39+00:00"
-    },
     "pa-10|Janelle Stelson": {
       "fec_id": "H4PA10104",
       "fec_name": "STELSON, JANELLE",
@@ -449,24 +467,6 @@
       "cash_on_hand": 166153.84,
       "through": "2026-11-23",
       "fetched_at": "2026-12-08T00:28:40+00:00"
-    },
-    "fl-14|Mike Beltran": {
-      "fec_id": "H6FL14237",
-      "fec_name": "BELTRAN, MIKE",
-      "raised": 3162318.05,
-      "spent": 1568687.33,
-      "cash_on_hand": 1593630.72,
-      "through": "2026-11-23",
-      "fetched_at": "2026-12-07T04:07:36+00:00"
-    },
-    "mi-10|Christina Hines": {
-      "fec_id": "H6MI10276",
-      "fec_name": "HINES, CHRISTINA",
-      "raised": 4807874.6,
-      "spent": 4719063.75,
-      "cash_on_hand": 88810.85,
-      "through": "2026-11-23",
-      "fetched_at": "2026-12-07T04:07:36+00:00"
     }
   },
   "problems": [
