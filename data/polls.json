@@ -1,7 +1,7 @@
 {
  "source": "VoteHub (votehub.com)",
  "method": "Simple average: polls ending in the last 45 days, no internal or party-sponsored polls, one poll per pollster (latest; likely voters preferred).",
- "updated": "2026-12-09T07:35:20+00:00",
+ "updated": "2026-12-10T01:27:41+00:00",
  "races": {
   "ak-sen": {
    "count": 1,
@@ -220,13 +220,13 @@
    ]
   },
   "me-sen": {
-   "count": 5,
-   "from": "2026-10-25",
+   "count": 4,
+   "from": "2026-10-26",
    "to": "2026-11-01",
    "stale": false,
    "avg": {
-    "Troy Jackson": 50.6,
-    "Susan Collins": 45.6
+    "Troy Jackson": 51.0,
+    "Susan Collins": 45.2
    },
    "polls": [
     {
@@ -271,17 +271,6 @@
      "values": {
       "Troy Jackson": 49.0,
       "Susan Collins": 45.0
-     }
-    },
-    {
-     "pollster": "Marist University",
-     "end": "2026-10-25",
-     "pop": "lv",
-     "n": 1449,
-     "url": "https://maristpoll.marist.edu/polls/the-midterm-elections-in-maine-october-2026/",
-     "values": {
-      "Troy Jackson": 49.0,
-      "Susan Collins": 47.0
      }
     }
    ]
@@ -377,13 +366,13 @@
    ]
   },
   "nc-sen": {
-   "count": 3,
-   "from": "2026-10-25",
+   "count": 2,
+   "from": "2026-10-29",
    "to": "2026-11-01",
    "stale": false,
    "avg": {
-    "Roy Cooper": 53.9,
-    "Michael Whatley": 43.1
+    "Roy Cooper": 55.2,
+    "Michael Whatley": 43.2
    },
    "polls": [
     {
@@ -406,17 +395,6 @@
      "values": {
       "Roy Cooper": 54.0,
       "Michael Whatley": 45.0
-     }
-    },
-    {
-     "pollster": "Quantus Insights",
-     "end": "2026-10-25",
-     "pop": "lv",
-     "n": 722,
-     "url": "https://quantusinsights.org/polling/f/north-carolina-senate-cooper-holds-a-9-point-lead-over-whatley",
-     "values": {
-      "Roy Cooper": 51.4,
-      "Michael Whatley": 42.8
      }
     }
    ]
@@ -582,15 +560,13 @@
    ]
   },
   "sc-sen": {
-   "count": 2,
-   "from": "2026-10-25",
+   "count": 1,
+   "from": "2026-10-30",
    "to": "2026-10-30",
    "stale": false,
    "avg": {
-    "Annie Andrews": 46.1,
-    "Darline Graham": 45.8,
-    "Mark Hackett": 1.0,
-    "Kasie Whitener": 2.0
+    "Annie Andrews": 46.2,
+    "Darline Graham": 44.6
    },
    "polls": [
     {
@@ -602,19 +578,6 @@
      "values": {
       "Darline Graham": 44.6,
       "Annie Andrews": 46.2
-     }
-    },
-    {
-     "pollster": "Targoz Market Research",
-     "end": "2026-10-25",
-     "pop": "lv",
-     "n": 895,
-     "url": "https://www.foxcarolina.com/2026/10/26/new-poll-shows-neck-and-neck-senate-race-double-digit-lead-governor-sc-midterms/",
-     "values": {
-      "Darline Graham": 47.0,
-      "Annie Andrews": 46.0,
-      "Kasie Whitener": 2.0,
-      "Mark Hackett": 1.0
      }
     }
    ]
@@ -643,13 +606,13 @@
    ]
   },
   "tx-sen": {
-   "count": 6,
-   "from": "2026-10-25",
+   "count": 5,
+   "from": "2026-10-27",
    "to": "2026-11-01",
    "stale": false,
    "avg": {
-    "James Talarico": 49.8,
-    "Ken Paxton": 46.2
+    "James Talarico": 49.9,
+    "Ken Paxton": 46.1
    },
    "polls": [
     {
@@ -705,17 +668,6 @@
      "values": {
       "James Talarico": 50.2,
       "Ken Paxton": 47.2
-     }
-    },
-    {
-     "pollster": "Texas Southern University Barbara Jordan Public Policy Research and Survey Center",
-     "end": "2026-10-25",
-     "pop": "lv",
-     "n": 2000,
-     "url": "https://www.jordanresearchcenter.org/publications/tsuoct2026-txelections-statewide2026",
-     "values": {
-      "James Talarico": 49.0,
-      "Ken Paxton": 47.0
      }
     }
    ]

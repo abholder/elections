@@ -1,8 +1,94 @@
 {
   "source": "Federal Election Commission (api.open.fec.gov)",
   "cycle": 2026,
-  "updated": "2026-12-09T07:35:13+00:00",
+  "updated": "2026-12-10T01:27:33+00:00",
   "candidates": {
+    "nc-sen|Michael Whatley": {
+      "fec_id": "S6NC00415",
+      "fec_name": "WHATLEY, MICHAEL",
+      "raised": 14195260.49,
+      "spent": 13666029.47,
+      "cash_on_hand": 529231.02,
+      "through": "2026-11-23",
+      "fetched_at": "2026-12-10T01:27:10+00:00"
+    },
+    "ga-sen|Jon Ossoff": {
+      "fec_id": "S8GA00180",
+      "fec_name": "OSSOFF, T. JONATHAN",
+      "raised": 144547715.43,
+      "spent": 146498663.74,
+      "cash_on_hand": 2380785.18,
+      "through": "2026-11-23",
+      "fetched_at": "2026-12-10T01:27:11+00:00"
+    },
+    "ga-sen|Mike Collins": {
+      "fec_id": "S6GA00390",
+      "fec_name": "COLLINS, MICHAEL A JR",
+      "raised": 11673453.67,
+      "spent": 11970090.95,
+      "cash_on_hand": 303051.64,
+      "through": "2026-11-23",
+      "fetched_at": "2026-12-10T01:27:12+00:00"
+    },
+    "mn-sen|Peggy Flanagan": {
+      "fec_id": "S6MN00440",
+      "fec_name": "FLANAGAN, MARGARET",
+      "raised": 13248621.71,
+      "spent": 13057615.0,
+      "cash_on_hand": 191006.71,
+      "through": "2026-11-23",
+      "fetched_at": "2026-12-10T01:27:13+00:00"
+    },
+    "mn-sen|Michele Tafoya": {
+      "fec_id": "S6MN00556",
+      "fec_name": "TAFOYA, MICHELE",
+      "fetched_at": "2026-12-10T01:27:13+00:00"
+    },
+    "az-01|Amish Shah": {
+      "fec_id": "H4AZ01194",
+      "fec_name": "SHAH, AMISH DR.",
+      "raised": 6271109.13,
+      "spent": 6274429.26,
+      "cash_on_hand": 88481.77,
+      "through": "2026-11-23",
+      "fetched_at": "2026-12-10T01:27:14+00:00"
+    },
+    "az-01|Jay Feely": {
+      "fec_id": "H6AZ05190",
+      "fec_name": "FEELY, THOMAS JAMES",
+      "raised": 4060652.18,
+      "spent": 3993642.54,
+      "cash_on_hand": 67009.64,
+      "through": "2026-11-23",
+      "fetched_at": "2026-12-10T01:27:15+00:00"
+    },
+    "ca-22|Randy Villegas": {
+      "fec_id": "H6CA22190",
+      "fec_name": "VILLEGAS, RANDY",
+      "raised": 6731076.27,
+      "spent": 6492379.32,
+      "cash_on_hand": 238696.95,
+      "through": "2026-11-23",
+      "fetched_at": "2026-12-10T01:27:16+00:00"
+    },
+    "ca-22|David Valadao": {
+      "fec_id": "H2CA20094",
+      "fec_name": "VALADAO, DAVID",
+      "raised": 6827666.36,
+      "spent": 6686564.54,
+      "cash_on_hand": 186637.35,
+      "through": "2026-11-23",
+      "fetched_at": "2026-12-10T01:27:17+00:00"
+    },
+    "fl-14|Kathy Castor": {
+      "fec_id": "H6FL11126",
+      "fec_name": "CASTOR, KATHY",
+      "raised": 5538809.02,
+      "spent": 5600767.11,
+      "cash_on_hand": 164771.78,
+      "through": "2026-11-23",
+      "fetched_at": "2026-12-10T01:27:17+00:00"
+    },
     "ks-sen|Roger Marshall": {
       "fec_id": "S0KS00315",
       "fec_name": "MARSHALL, ROGER W",
@@ -364,83 +450,6 @@
       "through": "2026-11-23",
       "fetched_at": "2026-12-08T00:28:40+00:00"
     },
-    "ga-sen|Jon Ossoff": {
-      "fec_id": "S8GA00180",
-      "fec_name": "OSSOFF, T. JONATHAN",
-      "raised": 144547715.43,
-      "spent": 146498663.74,
-      "cash_on_hand": 2380785.18,
-      "through": "2026-11-23",
-      "fetched_at": "2026-12-07T04:07:30+00:00"
-    },
-    "ga-sen|Mike Collins": {
-      "fec_id": "S6GA00390",
-      "fec_name": "COLLINS, MICHAEL A JR",
-      "raised": 11673453.67,
-      "spent": 11970090.95,
-      "cash_on_hand": 303051.64,
-      "through": "2026-11-23",
-      "fetched_at": "2026-12-07T04:07:31+00:00"
-    },
-    "mn-sen|Peggy Flanagan": {
-      "fec_id": "S6MN00440",
-      "fec_name": "FLANAGAN, MARGARET",
-      "raised": 13248621.71,
-      "spent": 13057615.0,
-      "cash_on_hand": 191006.71,
-      "through": "2026-11-23",
-      "fetched_at": "2026-12-07T04:07:31+00:00"
-    },
-    "mn-sen|Michele Tafoya": {
-      "fec_id": "S6MN00556",
-      "fec_name": "TAFOYA, MICHELE",
-      "fetched_at": "2026-12-07T04:07:32+00:00"
-    },
-    "az-01|Amish Shah": {
-      "fec_id": "H4AZ01194",
-      "fec_name": "SHAH, AMISH DR.",
-      "raised": 6271109.13,
-      "spent": 6274429.26,
-      "cash_on_hand": 88481.77,
-      "through": "2026-11-23",
-      "fetched_at": "2026-12-07T04:07:32+00:00"
-    },
-    "az-01|Jay Feely": {
-      "fec_id": "H6AZ05190",
-      "fec_name": "FEELY, THOMAS JAMES",
-      "raised": 4060652.18,
-      "spent": 3993642.54,
-      "cash_on_hand": 67009.64,
-      "through": "2026-11-23",
-      "fetched_at": "2026-12-07T04:07:33+00:00"
-    },
-    "ca-22|Randy Villegas": {
-      "fec_id": "H6CA22190",
-      "fec_name": "VILLEGAS, RANDY",
-      "raised": 6731076.27,
-      "spent": 6492379.32,
-      "cash_on_hand": 238696.95,
-      "through": "2026-11-23",
-      "fetched_at": "2026-12-07T04:07:34+00:00"
-    },
-    "ca-22|David Valadao": {
-      "fec_id": "H2CA20094",
-      "fec_name": "VALADAO, DAVID",
-      "raised": 6827666.36,
-      "spent": 6686564.54,
-      "cash_on_hand": 186637.35,
-      "through": "2026-11-23",
-      "fetched_at": "2026-12-07T04:07:35+00:00"
-    },
-    "fl-14|Kathy Castor": {
-      "fec_id": "H6FL11126",
-      "fec_name": "CASTOR, KATHY",
-      "raised": 5538809.02,
-      "spent": 5600767.11,
-      "cash_on_hand": 164771.78,
-      "through": "2026-11-23",
-      "fetched_at": "2026-12-07T04:07:35+00:00"
-    },
     "fl-14|Mike Beltran": {
       "fec_id": "H6FL14237",
       "fec_name": "BELTRAN, MIKE",
@@ -458,15 +467,6 @@
       "cash_on_hand": 88810.85,
       "through": "2026-11-23",
       "fetched_at": "2026-12-07T04:07:36+00:00"
-    },
-    "nc-sen|Michael Whatley": {
-      "fec_id": "S6NC00415",
-      "fec_name": "WHATLEY, MICHAEL",
-      "raised": 14195260.49,
-      "spent": 13666029.47,
-      "cash_on_hand": 529231.02,
-      "through": "2026-11-23",
-      "fetched_at": "2026-12-06T19:14:36+00:00"
     }
   },
   "problems": [
