@@ -1,7 +1,7 @@
 {
  "source": "VoteHub (votehub.com)",
  "method": "Simple average: polls ending in the last 45 days, no internal or party-sponsored polls, one poll per pollster (latest; likely voters preferred).",
- "updated": "2026-12-10T11:11:58+00:00",
+ "updated": "2026-12-11T04:21:30+00:00",
  "races": {
   "ak-sen": {
    "count": 1,
@@ -153,13 +153,13 @@
    ]
   },
   "ks-sen": {
-   "count": 5,
-   "from": "2026-10-26",
+   "count": 3,
+   "from": "2026-10-28",
    "to": "2026-11-01",
    "stale": false,
    "avg": {
-    "Adam Hamilton": 49.9,
-    "Roger Marshall": 44.4
+    "Adam Hamilton": 49.5,
+    "Roger Marshall": 44.7
    },
    "polls": [
     {
@@ -194,39 +194,17 @@
       "Roger Marshall": 47.1,
       "Adam Hamilton": 49.5
      }
-    },
-    {
-     "pollster": "CNN/SSRS",
-     "end": "2026-10-26",
-     "pop": "lv",
-     "n": 838,
-     "url": "https://www.cnn.com/2026/10/29/politics/cnn-polls-michigan-maine-texas-kansas-senate-races-midterms-vis",
-     "values": {
-      "Roger Marshall": 45.0,
-      "Adam Hamilton": 49.0
-     }
-    },
-    {
-     "pollster": "The Washington Post/George Mason University Schar School of Policy and Government",
-     "end": "2026-10-26",
-     "pop": "lv",
-     "n": 801,
-     "url": "https://www.washingtonpost.com/politics/2026/10/30/we-polled-kansas-democrats-wanted-talk-republicans-not-so-much/",
-     "values": {
-      "Roger Marshall": 43.0,
-      "Adam Hamilton": 52.0
-     }
     }
    ]
   },
   "me-sen": {
-   "count": 4,
-   "from": "2026-10-26",
+   "count": 3,
+   "from": "2026-10-31",
    "to": "2026-11-01",
    "stale": false,
    "avg": {
-    "Troy Jackson": 51.0,
-    "Susan Collins": 45.2
+    "Troy Jackson": 51.7,
+    "Susan Collins": 45.3
    },
    "polls": [
     {
@@ -259,17 +237,6 @@
      "url": "https://scholars.unh.edu/survey_center_polls/1013/",
      "values": {
       "Troy Jackson": 54.0,
-      "Susan Collins": 45.0
-     }
-    },
-    {
-     "pollster": "CNN/SSRS",
-     "end": "2026-10-26",
-     "pop": "lv",
-     "n": 783,
-     "url": "https://www.cnn.com/2026/10/29/politics/cnn-polls-michigan-maine-texas-kansas-senate-races-midterms-vis",
-     "values": {
-      "Troy Jackson": 49.0,
       "Susan Collins": 45.0
      }
     }

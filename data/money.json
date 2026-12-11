@@ -1,8 +1,98 @@
 {
   "source": "Federal Election Commission (api.open.fec.gov)",
   "cycle": 2026,
-  "updated": "2026-12-10T11:11:50+00:00",
+  "updated": "2026-12-11T04:21:22+00:00",
   "candidates": {
+    "pa-10|Janelle Stelson": {
+      "fec_id": "H4PA10104",
+      "fec_name": "STELSON, JANELLE",
+      "raised": 9965364.1,
+      "spent": 9805431.71,
+      "cash_on_hand": 175169.87,
+      "through": "2026-11-23",
+      "fetched_at": "2026-12-11T04:20:55+00:00"
+    },
+    "pa-10|Scott Perry": {
+      "fec_id": "H2PA04135",
+      "fec_name": "PERRY, SCOTT",
+      "raised": 7345331.54,
+      "spent": 7261096.68,
+      "cash_on_hand": 166153.84,
+      "through": "2026-11-23",
+      "fetched_at": "2026-12-11T04:20:57+00:00"
+    },
+    "tx-34|Vicente Gonzalez": {
+      "fec_id": "H6TX15162",
+      "fec_name": "GONZALEZ, VICENTE",
+      "raised": 5659601.48,
+      "spent": 5654420.44,
+      "cash_on_hand": 287240.8,
+      "through": "2026-11-23",
+      "fetched_at": "2026-12-11T04:20:58+00:00"
+    },
+    "tx-34|Eric Flores": {
+      "fec_id": "H6TX34080",
+      "fec_name": "FLORES, ERIC",
+      "raised": 4347407.39,
+      "spent": 4316843.54,
+      "cash_on_hand": 30538.85,
+      "through": "2026-11-23",
+      "fetched_at": "2026-12-11T04:20:59+00:00"
+    },
+    "va-02|Elaine Luria": {
+      "fec_id": "H6VA02198",
+      "fec_name": "LURIA, ELAINE",
+      "raised": 9035091.77,
+      "spent": 8898529.79,
+      "cash_on_hand": 136561.98,
+      "through": "2026-11-23",
+      "fetched_at": "2026-12-11T04:21:01+00:00"
+    },
+    "va-02|Jen Kiggans": {
+      "fec_id": "H2VA02064",
+      "fec_name": "KIGGANS, JENNIFER",
+      "raised": 8130028.45,
+      "spent": 8106905.52,
+      "cash_on_hand": 68600.33,
+      "through": "2026-11-23",
+      "fetched_at": "2026-12-11T04:21:02+00:00"
+    },
+    "wa-03|Marie Gluesenkamp Perez": {
+      "fec_id": "H2WA03217",
+      "fec_name": "GLUESENKAMP PEREZ, MARIE",
+      "raised": 10989525.36,
+      "spent": 10943567.91,
+      "cash_on_hand": 72417.82,
+      "through": "2026-11-23",
+      "fetched_at": "2026-12-11T04:21:03+00:00"
+    },
+    "wa-03|John Braun": {
+      "fec_id": "H6WA03275",
+      "fec_name": "BRAUN, JOHN",
+      "raised": 3568994.99,
+      "spent": 3539200.28,
+      "cash_on_hand": 29794.71,
+      "through": "2026-11-23",
+      "fetched_at": "2026-12-11T04:21:04+00:00"
+    },
+    "tx-sen|James Talarico": {
+      "fec_id": "S6TX00479",
+      "fec_name": "TALARICO, JAMES",
+      "raised": 173348831.8,
+      "spent": 169341178.08,
+      "cash_on_hand": 4007653.72,
+      "through": "2026-11-23",
+      "fetched_at": "2026-12-11T04:21:05+00:00"
+    },
+    "mo-05|Emanuel Cleaver": {
+      "fec_id": "H4MO05234",
+      "fec_name": "CLEAVER II, EMANUEL",
+      "raised": 1967459.6,
+      "spent": 2066944.65,
+      "cash_on_hand": 790141.77,
+      "through": "2026-11-23",
+      "fetched_at": "2026-12-11T04:21:06+00:00"
+    },
     "fl-14|Mike Beltran": {
       "fec_id": "H6FL14237",
       "fec_name": "BELTRAN, MIKE",
@@ -364,78 +454,6 @@
       "through": "2026-11-23",
       "fetched_at": "2026-12-08T22:20:26+00:00"
     },
-    "tx-34|Vicente Gonzalez": {
-      "fec_id": "H6TX15162",
-      "fec_name": "GONZALEZ, VICENTE",
-      "raised": 5659601.48,
-      "spent": 5654420.44,
-      "cash_on_hand": 287240.8,
-      "through": "2026-11-23",
-      "fetched_at": "2026-12-08T08:05:39+00:00"
-    },
-    "tx-34|Eric Flores": {
-      "fec_id": "H6TX34080",
-      "fec_name": "FLORES, ERIC",
-      "raised": 4347407.39,
-      "spent": 4316843.54,
-      "cash_on_hand": 30538.85,
-      "through": "2026-11-23",
-      "fetched_at": "2026-12-08T08:05:40+00:00"
-    },
-    "va-02|Elaine Luria": {
-      "fec_id": "H6VA02198",
-      "fec_name": "LURIA, ELAINE",
-      "raised": 9035091.77,
-      "spent": 8898529.79,
-      "cash_on_hand": 136561.98,
-      "through": "2026-11-23",
-      "fetched_at": "2026-12-08T08:05:41+00:00"
-    },
-    "va-02|Jen Kiggans": {
-      "fec_id": "H2VA02064",
-      "fec_name": "KIGGANS, JENNIFER",
-      "raised": 8130028.45,
-      "spent": 8106905.52,
-      "cash_on_hand": 68600.33,
-      "through": "2026-11-23",
-      "fetched_at": "2026-12-08T08:05:42+00:00"
-    },
-    "wa-03|Marie Gluesenkamp Perez": {
-      "fec_id": "H2WA03217",
-      "fec_name": "GLUESENKAMP PEREZ, MARIE",
-      "raised": 10989525.36,
-      "spent": 10943567.91,
-      "cash_on_hand": 72417.82,
-      "through": "2026-11-23",
-      "fetched_at": "2026-12-08T08:05:43+00:00"
-    },
-    "wa-03|John Braun": {
-      "fec_id": "H6WA03275",
-      "fec_name": "BRAUN, JOHN",
-      "raised": 3568994.99,
-      "spent": 3539200.28,
-      "cash_on_hand": 29794.71,
-      "through": "2026-11-23",
-      "fetched_at": "2026-12-08T08:05:44+00:00"
-    },
-    "tx-sen|James Talarico": {
-      "fec_id": "S6TX00479",
-      "fec_name": "TALARICO, JAMES",
-      "raised": 173348831.8,
-      "spent": 169341178.08,
-      "cash_on_hand": 4007653.72,
-      "through": "2026-11-23",
-      "fetched_at": "2026-12-08T08:05:45+00:00"
-    },
-    "mo-05|Emanuel Cleaver": {
-      "fec_id": "H4MO05234",
-      "fec_name": "CLEAVER II, EMANUEL",
-      "raised": 1967459.6,
-      "spent": 2066944.65,
-      "cash_on_hand": 790141.77,
-      "through": "2026-11-23",
-      "fetched_at": "2026-12-08T08:05:46+00:00"
-    },
     "mo-05|Rick Brattin": {
       "fec_id": "H2MO04199",
       "fec_name": "BRATTIN, RICHARD",
@@ -449,24 +467,6 @@
       "fec_id": "H6MO05197",
       "fec_name": "LANGKRAEHR, RANDALL DAVID (RANDY)",
       "fetched_at": "2026-12-08T08:05:48+00:00"
-    },
-    "pa-10|Janelle Stelson": {
-      "fec_id": "H4PA10104",
-      "fec_name": "STELSON, JANELLE",
-      "raised": 9965364.1,
-      "spent": 9805431.71,
-      "cash_on_hand": 175169.87,
-      "through": "2026-11-23",
-      "fetched_at": "2026-12-08T00:28:39+00:00"
-    },
-    "pa-10|Scott Perry": {
-      "fec_id": "H2PA04135",
-      "fec_name": "PERRY, SCOTT",
-      "raised": 7345331.54,
-      "spent": 7261096.68,
-      "cash_on_hand": 166153.84,
-      "through": "2026-11-23",
-      "fetched_at": "2026-12-08T00:28:40+00:00"
     }
   },
   "problems": [
