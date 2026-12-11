@@ -1,8 +1,90 @@
 {
   "source": "Federal Election Commission (api.open.fec.gov)",
   "cycle": 2026,
-  "updated": "2026-12-11T04:21:22+00:00",
+  "updated": "2026-12-11T11:58:40+00:00",
   "candidates": {
+    "mo-05|Rick Brattin": {
+      "fec_id": "H2MO04199",
+      "fec_name": "BRATTIN, RICHARD",
+      "raised": 466109.1,
+      "spent": 466050.4,
+      "cash_on_hand": 58.7,
+      "through": "2026-11-23",
+      "fetched_at": "2026-12-11T11:58:16+00:00"
+    },
+    "mo-05|Randy Langkraehr": {
+      "fec_id": "H6MO05197",
+      "fec_name": "LANGKRAEHR, RANDALL DAVID (RANDY)",
+      "fetched_at": "2026-12-11T11:58:17+00:00"
+    },
+    "tx-sen|Ken Paxton": {
+      "fec_id": "S6TX00388",
+      "fec_name": "PAXTON, WARREN KENNETH JR.",
+      "raised": 25937308.04,
+      "spent": 25553181.39,
+      "cash_on_hand": 384126.65,
+      "through": "2026-11-23",
+      "fetched_at": "2026-12-11T11:58:18+00:00"
+    },
+    "mo-06|Josh Smead": {
+      "fec_id": "H6MO06260",
+      "fec_name": "SMEAD, JOSH",
+      "raised": 174275.87,
+      "spent": 156961.53,
+      "cash_on_hand": 17314.34,
+      "through": "2026-11-23",
+      "fetched_at": "2026-12-11T11:58:18+00:00"
+    },
+    "me-sen|Troy Jackson": {
+      "fec_id": "S6ME00464",
+      "fec_name": "JACKSON, TROY DALE",
+      "raised": 33255647.25,
+      "spent": 32582441.02,
+      "cash_on_hand": 673206.23,
+      "through": "2026-12-02",
+      "fetched_at": "2026-12-11T11:58:19+00:00"
+    },
+    "mo-06|Chris Stigall": {
+      "fec_id": "H6MO06310",
+      "fec_name": "STIGALL, CHRIS",
+      "raised": 1159605.38,
+      "spent": 1058979.54,
+      "cash_on_hand": 100625.84,
+      "through": "2026-11-23",
+      "fetched_at": "2026-12-11T11:58:20+00:00"
+    },
+    "mo-06|Andy Maidment": {
+      "fec_id": "H2MO06269",
+      "fec_name": "MAIDMENT, EDWARD A. (ANDY)",
+      "fetched_at": "2026-12-11T11:58:21+00:00"
+    },
+    "me-sen|Susan Collins": {
+      "fec_id": "S6ME00159",
+      "fec_name": "COLLINS, SUSAN M.",
+      "raised": 27048511.11,
+      "spent": 27371673.78,
+      "cash_on_hand": 972029.81,
+      "through": "2026-11-23",
+      "fetched_at": "2026-12-11T11:58:22+00:00"
+    },
+    "oh-sen|Sherrod Brown": {
+      "fec_id": "S6OH00163",
+      "fec_name": "BROWN, SHERROD",
+      "raised": 77242027.47,
+      "spent": 74823606.35,
+      "cash_on_hand": 2418421.12,
+      "through": "2026-11-23",
+      "fetched_at": "2026-12-11T11:58:23+00:00"
+    },
+    "oh-sen|Jon Husted": {
+      "fec_id": "S6OH00304",
+      "fec_name": "HUSTED, JON",
+      "raised": 21314581.85,
+      "spent": 19941093.86,
+      "cash_on_hand": 1373487.99,
+      "through": "2026-11-23",
+      "fetched_at": "2026-12-11T11:58:23+00:00"
+    },
     "pa-10|Janelle Stelson": {
       "fec_id": "H4PA10104",
       "fec_name": "STELSON, JANELLE",
@@ -359,74 +441,6 @@
       "through": "2026-11-23",
       "fetched_at": "2026-12-09T07:34:56+00:00"
     },
-    "tx-sen|Ken Paxton": {
-      "fec_id": "S6TX00388",
-      "fec_name": "PAXTON, WARREN KENNETH JR.",
-      "raised": 25937308.04,
-      "spent": 25553181.39,
-      "cash_on_hand": 384126.65,
-      "through": "2026-11-23",
-      "fetched_at": "2026-12-08T22:20:18+00:00"
-    },
-    "mo-06|Josh Smead": {
-      "fec_id": "H6MO06260",
-      "fec_name": "SMEAD, JOSH",
-      "raised": 174275.87,
-      "spent": 156961.53,
-      "cash_on_hand": 17314.34,
-      "through": "2026-11-23",
-      "fetched_at": "2026-12-08T22:20:19+00:00"
-    },
-    "me-sen|Troy Jackson": {
-      "fec_id": "S6ME00464",
-      "fec_name": "JACKSON, TROY DALE",
-      "raised": 33255647.25,
-      "spent": 32582441.02,
-      "cash_on_hand": 673206.23,
-      "through": "2026-12-02",
-      "fetched_at": "2026-12-08T22:20:20+00:00"
-    },
-    "mo-06|Chris Stigall": {
-      "fec_id": "H6MO06310",
-      "fec_name": "STIGALL, CHRIS",
-      "raised": 1159605.38,
-      "spent": 1058979.54,
-      "cash_on_hand": 100625.84,
-      "through": "2026-11-23",
-      "fetched_at": "2026-12-08T22:20:20+00:00"
-    },
-    "mo-06|Andy Maidment": {
-      "fec_id": "H2MO06269",
-      "fec_name": "MAIDMENT, EDWARD A. (ANDY)",
-      "fetched_at": "2026-12-08T22:20:21+00:00"
-    },
-    "me-sen|Susan Collins": {
-      "fec_id": "S6ME00159",
-      "fec_name": "COLLINS, SUSAN M.",
-      "raised": 27048511.11,
-      "spent": 27371673.78,
-      "cash_on_hand": 972029.81,
-      "through": "2026-11-23",
-      "fetched_at": "2026-12-08T22:20:22+00:00"
-    },
-    "oh-sen|Sherrod Brown": {
-      "fec_id": "S6OH00163",
-      "fec_name": "BROWN, SHERROD",
-      "raised": 77242027.47,
-      "spent": 74823606.35,
-      "cash_on_hand": 2418421.12,
-      "through": "2026-11-23",
-      "fetched_at": "2026-12-08T22:20:23+00:00"
-    },
-    "oh-sen|Jon Husted": {
-      "fec_id": "S6OH00304",
-      "fec_name": "HUSTED, JON",
-      "raised": 21314581.85,
-      "spent": 19941093.86,
-      "cash_on_hand": 1373487.99,
-      "through": "2026-11-23",
-      "fetched_at": "2026-12-08T22:20:23+00:00"
-    },
     "ia-sen|Josh Turek": {
       "fec_id": "S6IA00298",
       "fec_name": "TUREK, JOSHUA",
@@ -453,20 +467,6 @@
       "cash_on_hand": 501490.38,
       "through": "2026-11-23",
       "fetched_at": "2026-12-08T22:20:26+00:00"
-    },
-    "mo-05|Rick Brattin": {
-      "fec_id": "H2MO04199",
-      "fec_name": "BRATTIN, RICHARD",
-      "raised": 466109.1,
-      "spent": 466050.4,
-      "cash_on_hand": 58.7,
-      "through": "2026-11-23",
-      "fetched_at": "2026-12-08T08:05:47+00:00"
-    },
-    "mo-05|Randy Langkraehr": {
-      "fec_id": "H6MO05197",
-      "fec_name": "LANGKRAEHR, RANDALL DAVID (RANDY)",
-      "fetched_at": "2026-12-08T08:05:48+00:00"
     }
   },
   "problems": [
