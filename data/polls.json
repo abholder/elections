@@ -1,7 +1,7 @@
 {
  "source": "VoteHub (votehub.com)",
  "method": "Simple average: polls ending in the last 45 days, no internal or party-sponsored polls, one poll per pollster (latest; likely voters preferred).",
- "updated": "2026-12-11T11:58:47+00:00",
+ "updated": "2026-12-12T04:08:13+00:00",
  "races": {
   "ak-sen": {
    "count": 1,
@@ -243,13 +243,13 @@
    ]
   },
   "mi-sen": {
-   "count": 4,
-   "from": "2026-10-27",
+   "count": 2,
+   "from": "2026-10-29",
    "to": "2026-11-01",
    "stale": false,
    "avg": {
-    "Abdul El-Sayed": 51.0,
-    "Mike Rogers": 43.8
+    "Abdul El-Sayed": 52.0,
+    "Mike Rogers": 44.5
    },
    "polls": [
     {
@@ -272,28 +272,6 @@
      "values": {
       "Abdul El-Sayed": 51.0,
       "Mike Rogers": 47.0
-     }
-    },
-    {
-     "pollster": "Mitchell Research & Communications",
-     "end": "2026-10-27",
-     "pop": "lv",
-     "n": 636,
-     "url": "https://www.cbsnews.com/detroit/news/el-sayed-widens-lead-rogers-michigan-senate-poll/",
-     "values": {
-      "Abdul El-Sayed": 51.0,
-      "Mike Rogers": 44.0
-     }
-    },
-    {
-     "pollster": "CNN/SSRS",
-     "end": "2026-10-27",
-     "pop": "lv",
-     "n": 768,
-     "url": "https://www.cnn.com/2026/10/29/politics/cnn-polls-michigan-maine-texas-kansas-senate-races-midterms-vis",
-     "values": {
-      "Abdul El-Sayed": 49.0,
-      "Mike Rogers": 42.0
      }
     }
    ]
@@ -573,13 +551,13 @@
    ]
   },
   "tx-sen": {
-   "count": 5,
-   "from": "2026-10-27",
+   "count": 3,
+   "from": "2026-10-28",
    "to": "2026-11-01",
    "stale": false,
    "avg": {
-    "James Talarico": 49.9,
-    "Ken Paxton": 46.1
+    "James Talarico": 50.2,
+    "Ken Paxton": 46.8
    },
    "polls": [
     {
@@ -613,28 +591,6 @@
      "values": {
       "Ken Paxton": 49.4,
       "James Talarico": 48.4
-     }
-    },
-    {
-     "pollster": "CNN/SSRS",
-     "end": "2026-10-27",
-     "pop": "lv",
-     "n": 923,
-     "url": "https://www.cnn.com/2026/10/29/politics/cnn-polls-michigan-maine-texas-kansas-senate-races-midterms-vis",
-     "values": {
-      "James Talarico": 49.0,
-      "Ken Paxton": 43.0
-     }
-    },
-    {
-     "pollster": "A2 Insights",
-     "end": "2026-10-27",
-     "pop": "lv",
-     "n": 631,
-     "url": "https://drive.google.com/file/d/1UACnmnM84Dd1hU0l6iqHNgXkyh5oCelO/view",
-     "values": {
-      "James Talarico": 50.2,
-      "Ken Paxton": 47.2
      }
     }
    ]
