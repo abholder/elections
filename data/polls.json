@@ -1,7 +1,7 @@
 {
  "source": "VoteHub (votehub.com)",
  "method": "Simple average: polls ending in the last 45 days, no internal or party-sponsored polls, one poll per pollster (latest; likely voters preferred).",
- "updated": "2026-12-12T12:15:48+00:00",
+ "updated": "2026-12-13T02:48:59+00:00",
  "races": {
   "ak-sen": {
    "count": 1,
@@ -27,13 +27,13 @@
    ]
   },
   "az-01": {
-   "count": 1,
-   "from": "2026-10-28",
+   "count": 2,
+   "from": "2026-10-01",
    "to": "2026-10-28",
-   "stale": false,
+   "stale": true,
    "avg": {
-    "Amish Shah": 49.0,
-    "Jay Feely": 45.0
+    "Amish Shah": 46.7,
+    "Jay Feely": 43.3
    },
    "polls": [
     {
@@ -46,6 +46,17 @@
       "Amish Shah": 49.0,
       "Jay Feely": 45.0
      }
+    },
+    {
+     "pollster": "FirstStrategic",
+     "end": "2026-10-01",
+     "pop": "lv",
+     "n": 400,
+     "url": "https://s3.documentcloud.org/documents/28722214/shahfeeley-poll-release.pdf",
+     "values": {
+      "Amish Shah": 44.4,
+      "Jay Feely": 41.6
+     }
     }
    ]
   },
@@ -53,7 +64,7 @@
    "count": 1,
    "from": "2026-10-28",
    "to": "2026-10-28",
-   "stale": false,
+   "stale": true,
    "avg": {
     "Randy Villegas": 54.0,
     "David Valadao": 44.0
@@ -153,13 +164,13 @@
    ]
   },
   "ks-sen": {
-   "count": 3,
-   "from": "2026-10-28",
+   "count": 2,
+   "from": "2026-11-01",
    "to": "2026-11-01",
    "stale": false,
    "avg": {
     "Adam Hamilton": 49.5,
-    "Roger Marshall": 44.7
+    "Roger Marshall": 43.5
    },
    "polls": [
     {
@@ -182,17 +193,6 @@
      "values": {
       "Roger Marshall": 43.0,
       "Adam Hamilton": 50.0
-     }
-    },
-    {
-     "pollster": "Emerson College",
-     "end": "2026-10-28",
-     "pop": "lv",
-     "n": 800,
-     "url": "https://emersoncollegepolling.com/october-2026-kansas-poll-hamilton-maintains-edge-over-marshall/",
-     "values": {
-      "Roger Marshall": 47.1,
-      "Adam Hamilton": 49.5
      }
     }
    ]
@@ -551,13 +551,13 @@
    ]
   },
   "tx-sen": {
-   "count": 3,
-   "from": "2026-10-28",
+   "count": 1,
+   "from": "2026-11-01",
    "to": "2026-11-01",
    "stale": false,
    "avg": {
-    "James Talarico": 50.2,
-    "Ken Paxton": 46.8
+    "James Talarico": 50.0,
+    "Ken Paxton": 43.0
    },
    "polls": [
     {
@@ -569,28 +569,6 @@
      "values": {
       "James Talarico": 50.0,
       "Ken Paxton": 43.0
-     }
-    },
-    {
-     "pollster": "ActiVote",
-     "end": "2026-10-28",
-     "pop": "lv",
-     "n": 400,
-     "url": "https://www.activote.net/polls/2026/tx-u-s-senate/",
-     "values": {
-      "James Talarico": 52.1,
-      "Ken Paxton": 47.9
-     }
-    },
-    {
-     "pollster": "Quantus Insights",
-     "end": "2026-10-28",
-     "pop": "lv",
-     "n": 1221,
-     "url": "https://quantusinsights.org/polling/f/texas-survey-paxton-up-one-abbott-ahead-by-five",
-     "values": {
-      "Ken Paxton": 49.4,
-      "James Talarico": 48.4
      }
     }
    ]
