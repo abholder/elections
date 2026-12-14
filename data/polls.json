@@ -1,7 +1,7 @@
 {
  "source": "VoteHub (votehub.com)",
  "method": "Simple average: polls ending in the last 45 days, no internal or party-sponsored polls, one poll per pollster (latest; likely voters preferred).",
- "updated": "2026-12-13T09:57:05+00:00",
+ "updated": "2026-12-14T02:27:06+00:00",
  "races": {
   "ak-sen": {
    "count": 1,
@@ -243,13 +243,13 @@
    ]
   },
   "mi-sen": {
-   "count": 2,
-   "from": "2026-10-29",
+   "count": 1,
+   "from": "2026-11-01",
    "to": "2026-11-01",
    "stale": false,
    "avg": {
-    "Abdul El-Sayed": 52.0,
-    "Mike Rogers": 44.5
+    "Abdul El-Sayed": 53.0,
+    "Mike Rogers": 42.0
    },
    "polls": [
     {
@@ -261,17 +261,6 @@
      "values": {
       "Abdul El-Sayed": 53.0,
       "Mike Rogers": 42.0
-     }
-    },
-    {
-     "pollster": "YouGov",
-     "end": "2026-10-29",
-     "pop": "lv",
-     "n": 2093,
-     "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/ttw_mi_20261026_lv.pdf",
-     "values": {
-      "Abdul El-Sayed": 51.0,
-      "Mike Rogers": 47.0
      }
     }
    ]
@@ -311,13 +300,13 @@
    ]
   },
   "nc-sen": {
-   "count": 2,
-   "from": "2026-10-29",
+   "count": 1,
+   "from": "2026-11-01",
    "to": "2026-11-01",
    "stale": false,
    "avg": {
-    "Roy Cooper": 55.2,
-    "Michael Whatley": 43.2
+    "Roy Cooper": 56.4,
+    "Michael Whatley": 41.5
    },
    "polls": [
     {
@@ -329,17 +318,6 @@
      "values": {
       "Roy Cooper": 56.4,
       "Michael Whatley": 41.5
-     }
-    },
-    {
-     "pollster": "East Carolina University",
-     "end": "2026-10-29",
-     "pop": "lv",
-     "n": 1041,
-     "url": "https://surveyresearch-ecu.reportablenews.com/pr/ecu-poll-cooper-leads-whatley-by-9-points-as-election-day-nears",
-     "values": {
-      "Roy Cooper": 54.0,
-      "Michael Whatley": 45.0
      }
     }
    ]
