@@ -1,16 +1,16 @@
 {
  "source": "VoteHub (votehub.com)",
  "method": "Simple average: polls ending in the last 45 days, no internal or party-sponsored polls, one poll per pollster (latest; likely voters preferred).",
- "updated": "2026-12-14T10:37:12+00:00",
+ "updated": "2026-12-15T08:34:35+00:00",
  "races": {
   "ak-sen": {
-   "count": 1,
-   "from": "2026-10-30",
+   "count": 3,
+   "from": "2026-09-30",
    "to": "2026-10-30",
-   "stale": false,
+   "stale": true,
    "avg": {
-    "Mary Peltola": 48.0,
-    "Dan Sullivan": 46.0
+    "Mary Peltola": 48.7,
+    "Dan Sullivan": 47.6
    },
    "polls": [
     {
@@ -22,6 +22,28 @@
      "values": {
       "Mary Peltola": 48.0,
       "Dan Sullivan": 46.0
+     }
+    },
+    {
+     "pollster": "Data for Progress",
+     "end": "2026-10-16",
+     "pop": "lv",
+     "n": 671,
+     "url": "https://www.dataforprogress.org/blog/2026/10/20/every-statewide-race-in-alaska-is-close-as-7-in-10-voters-worry-about-affording-gas-and-food",
+     "values": {
+      "Mary Peltola": 51.0,
+      "Dan Sullivan": 49.0
+     }
+    },
+    {
+     "pollster": "Quantus Insights",
+     "end": "2026-09-30",
+     "pop": "lv",
+     "n": 758,
+     "url": "https://quantusinsights.org/polling/f/quantus-insights-survey-sullivan-peltola-deadlocked-in-alaska",
+     "values": {
+      "Mary Peltola": 47.2,
+      "Dan Sullivan": 47.8
      }
     }
    ]
@@ -266,12 +288,12 @@
    ]
   },
   "mn-sen": {
-   "count": 2,
-   "from": "2026-10-30",
+   "count": 1,
+   "from": "2026-11-01",
    "to": "2026-11-01",
    "stale": false,
    "avg": {
-    "Peggy Flanagan": 48.5,
+    "Peggy Flanagan": 48.0,
     "Michele Tafoya": 46.0
    },
    "polls": [
@@ -283,17 +305,6 @@
      "url": "https://pollstergraph.com/poll/exclusive-atlas-us-mn-20261101-senate",
      "values": {
       "Peggy Flanagan": 48.0,
-      "Michele Tafoya": 46.0
-     }
-    },
-    {
-     "pollster": "InsiderAdvantage",
-     "end": "2026-10-30",
-     "pop": "lv",
-     "n": 1200,
-     "url": "https://insideradvantage.com/insideradvantage-final-minnesota-senate-survey-flanagan-49-tafoya-46/",
-     "values": {
-      "Peggy Flanagan": 49.0,
       "Michele Tafoya": 46.0
      }
     }
@@ -483,13 +494,15 @@
    ]
   },
   "sc-sen": {
-   "count": 1,
-   "from": "2026-10-30",
+   "count": 3,
+   "from": "2026-10-24",
    "to": "2026-10-30",
-   "stale": false,
+   "stale": true,
    "avg": {
-    "Annie Andrews": 46.2,
-    "Darline Graham": 44.6
+    "Annie Andrews": 46.4,
+    "Darline Graham": 47.5,
+    "Mark Hackett": 1.0,
+    "Kasie Whitener": 1.5
    },
    "polls": [
     {
@@ -501,6 +514,32 @@
      "values": {
       "Darline Graham": 44.6,
       "Annie Andrews": 46.2
+     }
+    },
+    {
+     "pollster": "Targoz Market Research",
+     "end": "2026-10-25",
+     "pop": "lv",
+     "n": 895,
+     "url": "https://www.foxcarolina.com/2026/10/26/new-poll-shows-neck-and-neck-senate-race-double-digit-lead-governor-sc-midterms/",
+     "values": {
+      "Darline Graham": 47.0,
+      "Annie Andrews": 46.0,
+      "Kasie Whitener": 2.0,
+      "Mark Hackett": 1.0
+     }
+    },
+    {
+     "pollster": "East Carolina University",
+     "end": "2026-10-24",
+     "pop": "lv",
+     "n": 955,
+     "url": "https://surveyresearch-ecu.reportablenews.com/pr/ecu-poll-finds-graham-leading-andrews-by-four-points",
+     "values": {
+      "Darline Graham": 51.0,
+      "Annie Andrews": 47.0,
+      "Kasie Whitener": 1.0,
+      "Mark Hackett": 1.0
      }
     }
    ]
