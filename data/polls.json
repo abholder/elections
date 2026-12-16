@@ -1,7 +1,7 @@
 {
  "source": "VoteHub (votehub.com)",
  "method": "Simple average: polls ending in the last 45 days, no internal or party-sponsored polls, one poll per pollster (latest; likely voters preferred).",
- "updated": "2026-12-15T16:36:45+00:00",
+ "updated": "2026-12-16T05:00:29+00:00",
  "races": {
   "ak-sen": {
    "count": 3,
@@ -152,13 +152,13 @@
    ]
   },
   "ia-sen": {
-   "count": 2,
-   "from": "2026-10-31",
+   "count": 1,
+   "from": "2026-11-01",
    "to": "2026-11-01",
    "stale": false,
    "avg": {
-    "Josh Turek": 47.0,
-    "Ashley Hinson": 47.5
+    "Josh Turek": 48.0,
+    "Ashley Hinson": 47.0
    },
    "polls": [
     {
@@ -170,17 +170,6 @@
      "values": {
       "Josh Turek": 48.0,
       "Ashley Hinson": 47.0
-     }
-    },
-    {
-     "pollster": "GrayHouse",
-     "end": "2026-10-31",
-     "pop": "lv",
-     "n": 601,
-     "url": "https://www.grayhouse.com/post/grayhouse-poll-hinson-leads-in-iowa-by-2",
-     "values": {
-      "Ashley Hinson": 48.0,
-      "Josh Turek": 46.0
      }
     }
    ]
@@ -220,13 +209,13 @@
    ]
   },
   "me-sen": {
-   "count": 3,
-   "from": "2026-10-31",
+   "count": 2,
+   "from": "2026-11-01",
    "to": "2026-11-01",
    "stale": false,
    "avg": {
-    "Troy Jackson": 51.7,
-    "Susan Collins": 45.3
+    "Troy Jackson": 50.5,
+    "Susan Collins": 45.5
    },
    "polls": [
     {
@@ -249,17 +238,6 @@
      "values": {
       "Troy Jackson": 50.0,
       "Susan Collins": 46.0
-     }
-    },
-    {
-     "pollster": "University of New Hampshire",
-     "end": "2026-10-31",
-     "pop": "lv",
-     "n": 1654,
-     "url": "https://scholars.unh.edu/survey_center_polls/1013/",
-     "values": {
-      "Troy Jackson": 54.0,
-      "Susan Collins": 45.0
      }
     }
    ]
@@ -368,12 +346,12 @@
    ]
   },
   "nh-sen": {
-   "count": 1,
-   "from": "2026-10-31",
+   "count": 3,
+   "from": "2026-10-19",
    "to": "2026-10-31",
-   "stale": false,
+   "stale": true,
    "avg": {
-    "Chris Pappas": 54.0,
+    "Chris Pappas": 50.7,
     "John E. Sununu": 42.0
    },
    "polls": [
@@ -386,6 +364,28 @@
      "values": {
       "Chris Pappas": 54.0,
       "John E. Sununu": 42.0
+     }
+    },
+    {
+     "pollster": "Saint Anselm",
+     "end": "2026-10-20",
+     "pop": "lv",
+     "n": 1672,
+     "url": "https://www.anselm.edu/about/anselmian-hub/news/new-saint-anselm-college-poll-finds-democrats-leading-congressional-races-affordability-concerns-shape-election-landscape",
+     "values": {
+      "Chris Pappas": 50.0,
+      "John E. Sununu": 43.0
+     }
+    },
+    {
+     "pollster": "University of Massachusetts Lowell Center for Public Opinion/YouGov",
+     "end": "2026-10-19",
+     "pop": "lv",
+     "n": 600,
+     "url": "https://www.uml.edu/news/press-releases/2026/102826-new-england-polls.aspx",
+     "values": {
+      "Chris Pappas": 48.0,
+      "John E. Sununu": 41.0
      }
     }
    ]
