@@ -1,8 +1,103 @@
 {
   "source": "Federal Election Commission (api.open.fec.gov)",
   "cycle": 2026,
-  "updated": "2026-12-16T10:08:47+00:00",
+  "updated": "2026-12-16T20:15:28+00:00",
   "candidates": {
+    "mo-06|Andy Maidment": {
+      "fec_id": "H2MO06269",
+      "fec_name": "MAIDMENT, EDWARD A. (ANDY)",
+      "fetched_at": "2026-12-16T20:15:03+00:00"
+    },
+    "me-sen|Susan Collins": {
+      "fec_id": "S6ME00159",
+      "fec_name": "COLLINS, SUSAN M.",
+      "raised": 27048511.11,
+      "spent": 27371673.78,
+      "cash_on_hand": 972029.81,
+      "through": "2026-11-23",
+      "fetched_at": "2026-12-16T20:15:04+00:00"
+    },
+    "oh-sen|Sherrod Brown": {
+      "fec_id": "S6OH00163",
+      "fec_name": "BROWN, SHERROD",
+      "raised": 77242027.47,
+      "spent": 74823606.35,
+      "cash_on_hand": 2418421.12,
+      "through": "2026-11-23",
+      "fetched_at": "2026-12-16T20:15:05+00:00"
+    },
+    "oh-sen|Jon Husted": {
+      "fec_id": "S6OH00304",
+      "fec_name": "HUSTED, JON",
+      "raised": 21314581.85,
+      "spent": 19941093.86,
+      "cash_on_hand": 1373487.99,
+      "through": "2026-11-23",
+      "fetched_at": "2026-12-16T20:15:06+00:00"
+    },
+    "ia-sen|Josh Turek": {
+      "fec_id": "S6IA00298",
+      "fec_name": "TUREK, JOSHUA",
+      "raised": 29215914.02,
+      "spent": 28336209.8,
+      "cash_on_hand": 879704.22,
+      "through": "2026-11-23",
+      "fetched_at": "2026-12-16T20:15:07+00:00"
+    },
+    "ia-sen|Ashley Hinson": {
+      "fec_id": "S6IA00314",
+      "fec_name": "ARENHOLZ, ASHLEY HINSON",
+      "raised": 15598096.6,
+      "spent": 17437295.35,
+      "cash_on_hand": 88876.65,
+      "through": "2026-11-23",
+      "fetched_at": "2026-12-16T20:15:08+00:00"
+    },
+    "ks-sen|Adam Hamilton": {
+      "fec_id": "S6KS00312",
+      "fec_name": "HAMILTON, ADAM",
+      "raised": 24935817.98,
+      "spent": 24434327.6,
+      "cash_on_hand": 501490.38,
+      "through": "2026-11-23",
+      "fetched_at": "2026-12-16T20:15:09+00:00"
+    },
+    "ks-sen|Roger Marshall": {
+      "fec_id": "S0KS00315",
+      "fec_name": "MARSHALL, ROGER W",
+      "raised": 8076146.53,
+      "spent": 8003800.59,
+      "cash_on_hand": 282304.8,
+      "through": "2026-11-23",
+      "fetched_at": "2026-12-16T20:15:09+00:00"
+    },
+    "ak-sen|Mary Peltola": {
+      "fec_id": "S6AK00276",
+      "fec_name": "PELTOLA, MARY",
+      "raised": 45768691.67,
+      "spent": 43546304.66,
+      "cash_on_hand": 2222387.01,
+      "through": "2026-11-23",
+      "fetched_at": "2026-12-16T20:15:10+00:00"
+    },
+    "ak-sen|Dan Sullivan": {
+      "fec_id": "S4AK00214",
+      "fec_name": "SULLIVAN, DAN",
+      "raised": 14920427.43,
+      "spent": 15259405.22,
+      "cash_on_hand": 392765.23,
+      "through": "2026-11-23",
+      "fetched_at": "2026-12-16T20:15:11+00:00"
+    },
+    "mi-sen|Abdul El-Sayed": {
+      "fec_id": "S6MI00418",
+      "fec_name": "EL-SAYED, ABDUL",
+      "raised": 71769165.03,
+      "spent": 70410683.53,
+      "cash_on_hand": 1358481.5,
+      "through": "2026-12-03",
+      "fetched_at": "2026-12-16T20:15:12+00:00"
+    },
     "wa-03|Marie Gluesenkamp Perez": {
       "fec_id": "H2WA03217",
       "fec_name": "GLUESENKAMP PEREZ, MARIE",
@@ -364,96 +459,6 @@
       "fec_name": "TAFOYA, MICHELE",
       "fetched_at": "2026-12-15T08:34:10+00:00"
     },
-    "me-sen|Susan Collins": {
-      "fec_id": "S6ME00159",
-      "fec_name": "COLLINS, SUSAN M.",
-      "raised": 27048511.11,
-      "spent": 27371673.78,
-      "cash_on_hand": 972029.81,
-      "through": "2026-11-23",
-      "fetched_at": "2026-12-14T10:36:40+00:00"
-    },
-    "oh-sen|Sherrod Brown": {
-      "fec_id": "S6OH00163",
-      "fec_name": "BROWN, SHERROD",
-      "raised": 77242027.47,
-      "spent": 74823606.35,
-      "cash_on_hand": 2418421.12,
-      "through": "2026-11-23",
-      "fetched_at": "2026-12-14T10:36:41+00:00"
-    },
-    "oh-sen|Jon Husted": {
-      "fec_id": "S6OH00304",
-      "fec_name": "HUSTED, JON",
-      "raised": 21314581.85,
-      "spent": 19941093.86,
-      "cash_on_hand": 1373487.99,
-      "through": "2026-11-23",
-      "fetched_at": "2026-12-14T10:36:42+00:00"
-    },
-    "ia-sen|Josh Turek": {
-      "fec_id": "S6IA00298",
-      "fec_name": "TUREK, JOSHUA",
-      "raised": 29215914.02,
-      "spent": 28336209.8,
-      "cash_on_hand": 879704.22,
-      "through": "2026-11-23",
-      "fetched_at": "2026-12-14T10:36:42+00:00"
-    },
-    "ia-sen|Ashley Hinson": {
-      "fec_id": "S6IA00314",
-      "fec_name": "ARENHOLZ, ASHLEY HINSON",
-      "raised": 15598096.6,
-      "spent": 17437295.35,
-      "cash_on_hand": 88876.65,
-      "through": "2026-11-23",
-      "fetched_at": "2026-12-14T10:36:43+00:00"
-    },
-    "ks-sen|Adam Hamilton": {
-      "fec_id": "S6KS00312",
-      "fec_name": "HAMILTON, ADAM",
-      "raised": 24935817.98,
-      "spent": 24434327.6,
-      "cash_on_hand": 501490.38,
-      "through": "2026-11-23",
-      "fetched_at": "2026-12-14T10:36:44+00:00"
-    },
-    "ks-sen|Roger Marshall": {
-      "fec_id": "S0KS00315",
-      "fec_name": "MARSHALL, ROGER W",
-      "raised": 8076146.53,
-      "spent": 8003800.59,
-      "cash_on_hand": 282304.8,
-      "through": "2026-11-23",
-      "fetched_at": "2026-12-14T10:36:45+00:00"
-    },
-    "ak-sen|Mary Peltola": {
-      "fec_id": "S6AK00276",
-      "fec_name": "PELTOLA, MARY",
-      "raised": 45768691.67,
-      "spent": 43546304.66,
-      "cash_on_hand": 2222387.01,
-      "through": "2026-11-23",
-      "fetched_at": "2026-12-14T10:36:45+00:00"
-    },
-    "ak-sen|Dan Sullivan": {
-      "fec_id": "S4AK00214",
-      "fec_name": "SULLIVAN, DAN",
-      "raised": 14920427.43,
-      "spent": 15259405.22,
-      "cash_on_hand": 392765.23,
-      "through": "2026-11-23",
-      "fetched_at": "2026-12-14T10:36:46+00:00"
-    },
-    "mi-sen|Abdul El-Sayed": {
-      "fec_id": "S6MI00418",
-      "fec_name": "EL-SAYED, ABDUL",
-      "raised": 71769165.03,
-      "spent": 70410683.53,
-      "cash_on_hand": 1358481.5,
-      "through": "2026-12-03",
-      "fetched_at": "2026-12-14T10:36:47+00:00"
-    },
     "mi-sen|Mike Rogers": {
       "fec_id": "S4MI00595",
       "fec_name": "ROGERS, MICHAEL J",
@@ -462,11 +467,6 @@
       "cash_on_hand": 614485.05,
       "through": "2026-11-23",
       "fetched_at": "2026-12-14T10:36:47+00:00"
-    },
-    "mo-06|Andy Maidment": {
-      "fec_id": "H2MO06269",
-      "fec_name": "MAIDMENT, EDWARD A. (ANDY)",
-      "fetched_at": "2026-12-14T02:26:41+00:00"
     }
   },
   "problems": [
