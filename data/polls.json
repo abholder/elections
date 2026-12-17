@@ -1,7 +1,7 @@
 {
  "source": "VoteHub (votehub.com)",
  "method": "Simple average: polls ending in the last 45 days, no internal or party-sponsored polls, one poll per pollster (latest; likely voters preferred).",
- "updated": "2026-12-16T20:15:35+00:00",
+ "updated": "2026-12-17T03:08:24+00:00",
  "races": {
   "ak-sen": {
    "count": 3,
@@ -152,13 +152,13 @@
    ]
   },
   "ia-sen": {
-   "count": 1,
-   "from": "2026-11-01",
+   "count": 3,
+   "from": "2026-10-23",
    "to": "2026-11-01",
-   "stale": false,
+   "stale": true,
    "avg": {
-    "Josh Turek": 48.0,
-    "Ashley Hinson": 47.0
+    "Josh Turek": 46.3,
+    "Ashley Hinson": 46.0
    },
    "polls": [
     {
@@ -171,17 +171,39 @@
       "Josh Turek": 48.0,
       "Ashley Hinson": 47.0
      }
+    },
+    {
+     "pollster": "GrayHouse",
+     "end": "2026-10-31",
+     "pop": "lv",
+     "n": 601,
+     "url": "https://www.grayhouse.com/post/grayhouse-poll-hinson-leads-in-iowa-by-2",
+     "values": {
+      "Ashley Hinson": 48.0,
+      "Josh Turek": 46.0
+     }
+    },
+    {
+     "pollster": "Echelon Insights",
+     "end": "2026-10-23",
+     "pop": "lv",
+     "n": 403,
+     "url": "https://netchoice.org/netchoice-echelon-insights-poll-voters-rank-ai-regulation-far-behind-cost-of-living-want-one-national-ai-standard/",
+     "values": {
+      "Josh Turek": 45.0,
+      "Ashley Hinson": 43.0
+     }
     }
    ]
   },
   "ks-sen": {
-   "count": 2,
-   "from": "2026-11-01",
+   "count": 3,
+   "from": "2026-10-28",
    "to": "2026-11-01",
-   "stale": false,
+   "stale": true,
    "avg": {
     "Adam Hamilton": 49.5,
-    "Roger Marshall": 43.5
+    "Roger Marshall": 44.7
    },
    "polls": [
     {
@@ -205,17 +227,28 @@
       "Roger Marshall": 43.0,
       "Adam Hamilton": 50.0
      }
+    },
+    {
+     "pollster": "Emerson College",
+     "end": "2026-10-28",
+     "pop": "lv",
+     "n": 800,
+     "url": "https://emersoncollegepolling.com/october-2026-kansas-poll-hamilton-maintains-edge-over-marshall/",
+     "values": {
+      "Roger Marshall": 47.1,
+      "Adam Hamilton": 49.5
+     }
     }
    ]
   },
   "me-sen": {
-   "count": 2,
-   "from": "2026-11-01",
+   "count": 3,
+   "from": "2026-10-31",
    "to": "2026-11-01",
-   "stale": false,
+   "stale": true,
    "avg": {
-    "Troy Jackson": 50.5,
-    "Susan Collins": 45.5
+    "Troy Jackson": 51.7,
+    "Susan Collins": 45.3
    },
    "polls": [
     {
@@ -239,17 +272,28 @@
       "Troy Jackson": 50.0,
       "Susan Collins": 46.0
      }
+    },
+    {
+     "pollster": "University of New Hampshire",
+     "end": "2026-10-31",
+     "pop": "lv",
+     "n": 1654,
+     "url": "https://scholars.unh.edu/survey_center_polls/1013/",
+     "values": {
+      "Troy Jackson": 54.0,
+      "Susan Collins": 45.0
+     }
     }
    ]
   },
   "mi-sen": {
-   "count": 1,
-   "from": "2026-11-01",
+   "count": 3,
+   "from": "2026-10-27",
    "to": "2026-11-01",
-   "stale": false,
+   "stale": true,
    "avg": {
-    "Abdul El-Sayed": 53.0,
-    "Mike Rogers": 42.0
+    "Abdul El-Sayed": 51.0,
+    "Mike Rogers": 43.7
    },
    "polls": [
     {
@@ -262,17 +306,39 @@
       "Abdul El-Sayed": 53.0,
       "Mike Rogers": 42.0
      }
+    },
+    {
+     "pollster": "YouGov",
+     "end": "2026-10-29",
+     "pop": "lv",
+     "n": 2093,
+     "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/ttw_mi_20261026_lv.pdf",
+     "values": {
+      "Abdul El-Sayed": 51.0,
+      "Mike Rogers": 47.0
+     }
+    },
+    {
+     "pollster": "CNN/SSRS",
+     "end": "2026-10-27",
+     "pop": "lv",
+     "n": 768,
+     "url": "https://www.cnn.com/2026/10/29/politics/cnn-polls-michigan-maine-texas-kansas-senate-races-midterms-vis",
+     "values": {
+      "Abdul El-Sayed": 49.0,
+      "Mike Rogers": 42.0
+     }
     }
    ]
   },
   "mn-sen": {
-   "count": 1,
-   "from": "2026-11-01",
+   "count": 3,
+   "from": "2026-10-12",
    "to": "2026-11-01",
-   "stale": false,
+   "stale": true,
    "avg": {
-    "Peggy Flanagan": 48.0,
-    "Michele Tafoya": 46.0
+    "Peggy Flanagan": 47.3,
+    "Michele Tafoya": 44.7
    },
    "polls": [
     {
@@ -285,17 +351,39 @@
       "Peggy Flanagan": 48.0,
       "Michele Tafoya": 46.0
      }
+    },
+    {
+     "pollster": "InsiderAdvantage",
+     "end": "2026-10-30",
+     "pop": "lv",
+     "n": 1200,
+     "url": "https://insideradvantage.com/insideradvantage-final-minnesota-senate-survey-flanagan-49-tafoya-46/",
+     "values": {
+      "Peggy Flanagan": 49.0,
+      "Michele Tafoya": 46.0
+     }
+    },
+    {
+     "pollster": "SurveyUSA",
+     "end": "2026-10-12",
+     "pop": "lv",
+     "n": 718,
+     "url": "https://kstp.com/kstp-news/top-news/kstp-surveyusa-poll-swing-in-senate-and-ag-races-klobuchar-up-slightly-on-demuth/",
+     "values": {
+      "Peggy Flanagan": 45.0,
+      "Michele Tafoya": 42.0
+     }
     }
    ]
   },
   "nc-sen": {
-   "count": 1,
-   "from": "2026-11-01",
+   "count": 3,
+   "from": "2026-10-25",
    "to": "2026-11-01",
-   "stale": false,
+   "stale": true,
    "avg": {
-    "Roy Cooper": 56.4,
-    "Michael Whatley": 41.5
+    "Roy Cooper": 53.9,
+    "Michael Whatley": 43.1
    },
    "polls": [
     {
@@ -307,6 +395,28 @@
      "values": {
       "Roy Cooper": 56.4,
       "Michael Whatley": 41.5
+     }
+    },
+    {
+     "pollster": "East Carolina University",
+     "end": "2026-10-29",
+     "pop": "lv",
+     "n": 1041,
+     "url": "https://surveyresearch-ecu.reportablenews.com/pr/ecu-poll-cooper-leads-whatley-by-9-points-as-election-day-nears",
+     "values": {
+      "Roy Cooper": 54.0,
+      "Michael Whatley": 45.0
+     }
+    },
+    {
+     "pollster": "Quantus Insights",
+     "end": "2026-10-25",
+     "pop": "lv",
+     "n": 722,
+     "url": "https://quantusinsights.org/polling/f/north-carolina-senate-cooper-holds-a-9-point-lead-over-whatley",
+     "values": {
+      "Roy Cooper": 51.4,
+      "Michael Whatley": 42.8
      }
     }
    ]
@@ -437,13 +547,13 @@
    ]
   },
   "oh-sen": {
-   "count": 2,
-   "from": "2026-11-01",
+   "count": 3,
+   "from": "2026-10-23",
    "to": "2026-11-01",
-   "stale": false,
+   "stale": true,
    "avg": {
-    "Sherrod Brown": 49.0,
-    "Jon Husted": 44.5
+    "Sherrod Brown": 48.3,
+    "Jon Husted": 45.3
    },
    "polls": [
     {
@@ -466,6 +576,17 @@
      "values": {
       "Sherrod Brown": 49.0,
       "Jon Husted": 45.0
+     }
+    },
+    {
+     "pollster": "Echelon Insights",
+     "end": "2026-10-23",
+     "pop": "lv",
+     "n": 508,
+     "url": "https://netchoice.org/netchoice-echelon-insights-poll-voters-rank-ai-regulation-far-behind-cost-of-living-want-one-national-ai-standard/",
+     "values": {
+      "Sherrod Brown": 47.0,
+      "Jon Husted": 47.0
      }
     }
    ]
@@ -568,13 +689,13 @@
    ]
   },
   "tx-sen": {
-   "count": 1,
-   "from": "2026-11-01",
+   "count": 3,
+   "from": "2026-10-28",
    "to": "2026-11-01",
-   "stale": false,
+   "stale": true,
    "avg": {
-    "James Talarico": 50.0,
-    "Ken Paxton": 43.0
+    "James Talarico": 50.2,
+    "Ken Paxton": 46.8
    },
    "polls": [
     {
@@ -586,6 +707,28 @@
      "values": {
       "James Talarico": 50.0,
       "Ken Paxton": 43.0
+     }
+    },
+    {
+     "pollster": "ActiVote",
+     "end": "2026-10-28",
+     "pop": "lv",
+     "n": 400,
+     "url": "https://www.activote.net/polls/2026/tx-u-s-senate/",
+     "values": {
+      "James Talarico": 52.1,
+      "Ken Paxton": 47.9
+     }
+    },
+    {
+     "pollster": "Quantus Insights",
+     "end": "2026-10-28",
+     "pop": "lv",
+     "n": 1221,
+     "url": "https://quantusinsights.org/polling/f/texas-survey-paxton-up-one-abbott-ahead-by-five",
+     "values": {
+      "Ken Paxton": 49.4,
+      "James Talarico": 48.4
      }
     }
    ]
