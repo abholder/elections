@@ -1,7 +1,7 @@
 {
  "source": "VoteHub (votehub.com)",
  "method": "Simple average: polls ending in the last 45 days, no internal or party-sponsored polls, one poll per pollster (latest; likely voters preferred).",
- "updated": "2026-12-17T17:12:01+00:00",
+ "updated": "2026-12-18T02:01:37+00:00",
  "races": {
   "ak-sen": {
    "count": 3,
@@ -129,13 +129,13 @@
    ]
   },
   "ga-sen": {
-   "count": 1,
-   "from": "2026-11-02",
+   "count": 3,
+   "from": "2026-10-20",
    "to": "2026-11-02",
-   "stale": false,
+   "stale": true,
    "avg": {
-    "Jon Ossoff": 53.0,
-    "Mike Collins": 46.0
+    "Jon Ossoff": 54.0,
+    "Mike Collins": 44.0
    },
    "polls": [
     {
@@ -146,6 +146,28 @@
      "url": "https://jamesmagazinega.com/2026/11/02/48131/",
      "values": {
       "Jon Ossoff": 53.0,
+      "Mike Collins": 46.0
+     }
+    },
+    {
+     "pollster": "Echelon Insights",
+     "end": "2026-10-23",
+     "pop": "lv",
+     "n": 508,
+     "url": "https://netchoice.org/netchoice-echelon-insights-poll-voters-rank-ai-regulation-far-behind-cost-of-living-want-one-national-ai-standard/",
+     "values": {
+      "Jon Ossoff": 55.0,
+      "Mike Collins": 40.0
+     }
+    },
+    {
+     "pollster": "ActiVote",
+     "end": "2026-10-20",
+     "pop": "lv",
+     "n": 400,
+     "url": "https://www.activote.net/polls/2026/ga-u-s-senate/",
+     "values": {
+      "Jon Ossoff": 54.0,
       "Mike Collins": 46.0
      }
     }
