@@ -1,6 +1,6 @@
 {
  "source": "Kalshi (kalshi.com)",
- "updated": "2026-12-20T01:45:57+00:00",
+ "updated": "2026-12-20T16:05:35+00:00",
  "control": {
   "Senate": {
    "R": 0,
@@ -63,9 +63,19 @@
   "mn-sen": {
    "Peggy Flanagan": 100,
    "Michele Tafoya": 0
+  },
+  "fl-14": {
+   "Mike Beltran": 2,
+   "Kathy Castor": 99
+  },
+  "oh-07": {
+   "Max Miller": 0,
+   "Brian Poindexter": 99
+  },
+  "mo-06": {
+   "Josh Smead": 5,
+   "Chris Stigall": 100
   }
  },
- "problems": [
-  "House events: HTTP Error 500: Internal Server Error"
- ]
+ "problems": []
 }
