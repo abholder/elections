@@ -1,6 +1,6 @@
 {
  "source": "Kalshi (kalshi.com)",
- "updated": "2026-12-21T20:11:53+00:00",
+ "updated": "2026-12-22T03:45:08+00:00",
  "control": {
   "Senate": {
    "R": 0,
@@ -36,6 +36,14 @@
    "Adam Hamilton": 100,
    "Roger Marshall": 0
   },
+  "ak-sen": {
+   "Mary Peltola": 100,
+   "Dan Sullivan": 0
+  },
+  "mi-sen": {
+   "Abdul El-Sayed": 100,
+   "Mike Rogers": 0
+  },
   "ne-sen": {
    "Dan Osborn": 0,
    "Pete Ricketts": 100
@@ -54,8 +62,6 @@
   }
  },
  "problems": [
-  "ak-sen (SENATEAK-26): HTTP Error 429: Too Many Requests",
-  "mi-sen (SENATEMI-26): HTTP Error 429: Too Many Requests",
   "nh-sen (SENATENH-26): HTTP Error 429: Too Many Requests",
   "ga-sen (SENATEGA-26): HTTP Error 429: Too Many Requests",
   "fl-14 (KXHOUSERACE-FL14-26): HTTP Error 429: Too Many Requests",
