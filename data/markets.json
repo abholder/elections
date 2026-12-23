@@ -1,6 +1,6 @@
 {
  "source": "Kalshi (kalshi.com)",
- "updated": "2026-12-22T17:57:04+00:00",
+ "updated": "2026-12-23T03:13:54+00:00",
  "control": {
   "Senate": {
    "R": 0,
@@ -36,17 +36,13 @@
    "Adam Hamilton": 100,
    "Roger Marshall": 0
   },
-  "ak-sen": {
-   "Mary Peltola": 100,
-   "Dan Sullivan": 0
-  },
   "mi-sen": {
    "Abdul El-Sayed": 100,
    "Mike Rogers": 0
   },
-  "nh-sen": {
-   "Chris Pappas": 100,
-   "John E. Sununu": 0
+  "ne-sen": {
+   "Dan Osborn": 0,
+   "Pete Ricketts": 100
   },
   "nc-sen": {
    "Roy Cooper": 100,
@@ -56,9 +52,9 @@
    "Peggy Flanagan": 100,
    "Michele Tafoya": 0
   },
-  "oh-07": {
-   "Max Miller": 0,
-   "Brian Poindexter": 99
+  "fl-14": {
+   "Mike Beltran": 2,
+   "Kathy Castor": 99
   },
   "mo-06": {
    "Josh Smead": 5,
@@ -66,8 +62,9 @@
   }
  },
  "problems": [
-  "ne-sen (SENATENE-26): HTTP Error 429: Too Many Requests",
+  "ak-sen (SENATEAK-26): HTTP Error 429: Too Many Requests",
+  "nh-sen (SENATENH-26): HTTP Error 429: Too Many Requests",
   "ga-sen (SENATEGA-26): HTTP Error 429: Too Many Requests",
-  "fl-14 (KXHOUSERACE-FL14-26): HTTP Error 429: Too Many Requests"
+  "oh-07 (KXHOUSERACE-OH07-26): HTTP Error 429: Too Many Requests"
  ]
 }
