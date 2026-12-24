@@ -1,6 +1,6 @@
 {
  "source": "Kalshi (kalshi.com)",
- "updated": "2026-12-23T17:52:31+00:00",
+ "updated": "2026-12-24T03:06:22+00:00",
  "control": {
   "Senate": {
    "R": 0,
@@ -44,17 +44,9 @@
    "Abdul El-Sayed": 100,
    "Mike Rogers": 0
   },
-  "ne-sen": {
-   "Dan Osborn": 0,
-   "Pete Ricketts": 100
-  },
   "nh-sen": {
    "Chris Pappas": 100,
    "John E. Sununu": 0
-  },
-  "nc-sen": {
-   "Roy Cooper": 100,
-   "Michael Whatley": 0
   },
   "ga-sen": {
    "Jon Ossoff": 100,
@@ -64,13 +56,15 @@
    "Mike Beltran": 2,
    "Kathy Castor": 99
   },
-  "oh-07": {
-   "Max Miller": 0,
-   "Brian Poindexter": 99
+  "mo-06": {
+   "Josh Smead": 5,
+   "Chris Stigall": 100
   }
  },
  "problems": [
+  "ne-sen (SENATENE-26): HTTP Error 429: Too Many Requests",
+  "nc-sen (SENATENC-26): HTTP Error 429: Too Many Requests",
   "mn-sen (SENATEMN-26): HTTP Error 429: Too Many Requests",
-  "mo-06 (KXHOUSERACE-MO06-26): HTTP Error 429: Too Many Requests"
+  "oh-07 (KXHOUSERACE-OH07-26): HTTP Error 429: Too Many Requests"
  ]
 }
