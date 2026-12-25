@@ -1,6 +1,6 @@
 {
  "source": "Kalshi (kalshi.com)",
- "updated": "2026-12-25T02:57:22+00:00",
+ "updated": "2026-12-25T17:41:00+00:00",
  "control": {
   "Senate": {
    "R": 0,
@@ -28,6 +28,10 @@
    "Annie Andrews": 100,
    "Darline Graham": 0
   },
+  "ia-sen": {
+   "Josh Turek": 100,
+   "Ashley Hinson": 0
+  },
   "ks-sen": {
    "Adam Hamilton": 100,
    "Roger Marshall": 0
@@ -40,25 +44,24 @@
    "Chris Pappas": 100,
    "John E. Sununu": 0
   },
-  "ga-sen": {
-   "Jon Ossoff": 100,
-   "Mike Collins": 0
+  "nc-sen": {
+   "Roy Cooper": 100,
+   "Michael Whatley": 0
   },
-  "fl-14": {
-   "Mike Beltran": 2,
-   "Kathy Castor": 99
+  "mn-sen": {
+   "Peggy Flanagan": 100,
+   "Michele Tafoya": 0
   },
-  "mo-06": {
-   "Josh Smead": 5,
-   "Chris Stigall": 100
+  "oh-07": {
+   "Max Miller": 0,
+   "Brian Poindexter": 99
   }
  },
  "problems": [
-  "ia-sen (SENATEIA-26): HTTP Error 429: Too Many Requests",
   "ak-sen (SENATEAK-26): HTTP Error 429: Too Many Requests",
   "ne-sen (SENATENE-26): HTTP Error 429: Too Many Requests",
-  "nc-sen (SENATENC-26): HTTP Error 429: Too Many Requests",
-  "mn-sen (SENATEMN-26): HTTP Error 429: Too Many Requests",
-  "oh-07 (KXHOUSERACE-OH07-26): HTTP Error 429: Too Many Requests"
+  "ga-sen (SENATEGA-26): HTTP Error 429: Too Many Requests",
+  "fl-14 (KXHOUSERACE-FL14-26): HTTP Error 429: Too Many Requests",
+  "mo-06 (KXHOUSERACE-MO06-26): HTTP Error 429: Too Many Requests"
  ]
 }
