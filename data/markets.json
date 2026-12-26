@@ -1,61 +1,27 @@
 {
  "source": "Kalshi (kalshi.com)",
- "updated": "2026-12-26T02:50:57+00:00",
+ "updated": "2026-12-26T16:50:04+00:00",
  "control": {
-  "Senate": {
-   "R": 0,
-   "D": 100
-  },
-  "House": {
-   "R": 0,
-   "D": 100
-  }
+  "Senate": {},
+  "House": {}
  },
- "races": {
-  "tx-sen": {
-   "James Talarico": 100,
-   "Ken Paxton": 0
-  },
-  "me-sen": {
-   "Troy Jackson": 100,
-   "Susan Collins": 0
-  },
-  "oh-sen": {
-   "Sherrod Brown": 100,
-   "Jon Husted": 0
-  },
-  "ia-sen": {
-   "Josh Turek": 100,
-   "Ashley Hinson": 0
-  },
-  "ak-sen": {
-   "Mary Peltola": 100,
-   "Dan Sullivan": 0
-  },
-  "ne-sen": {
-   "Dan Osborn": 0,
-   "Pete Ricketts": 100
-  },
-  "nc-sen": {
-   "Roy Cooper": 100,
-   "Michael Whatley": 0
-  },
-  "mn-sen": {
-   "Peggy Flanagan": 100,
-   "Michele Tafoya": 0
-  },
-  "oh-07": {
-   "Max Miller": 0,
-   "Brian Poindexter": 99
-  }
- },
+ "races": {},
  "problems": [
-  "sc-sen (SENATESC-26): HTTP Error 429: Too Many Requests",
-  "ks-sen (SENATEKS-26): HTTP Error 429: Too Many Requests",
-  "mi-sen (SENATEMI-26): HTTP Error 429: Too Many Requests",
-  "nh-sen (SENATENH-26): HTTP Error 429: Too Many Requests",
+  "tx-sen: no markets matched our candidates",
+  "me-sen: no markets matched our candidates",
+  "oh-sen: no markets matched our candidates",
+  "sc-sen: no markets matched our candidates",
+  "ia-sen (SENATEIA-26): HTTP Error 429: Too Many Requests",
+  "ks-sen: no markets matched our candidates",
+  "ak-sen (SENATEAK-26): HTTP Error 429: Too Many Requests",
+  "mi-sen: no markets matched our candidates",
+  "ne-sen (SENATENE-26): HTTP Error 429: Too Many Requests",
+  "nh-sen: no markets matched our candidates",
+  "nc-sen: no markets matched our candidates",
   "ga-sen (SENATEGA-26): HTTP Error 429: Too Many Requests",
+  "mn-sen: no markets matched our candidates",
   "fl-14 (KXHOUSERACE-FL14-26): HTTP Error 429: Too Many Requests",
+  "oh-07: no markets matched our candidates",
   "mo-06 (KXHOUSERACE-MO06-26): HTTP Error 429: Too Many Requests"
  ]
 }
