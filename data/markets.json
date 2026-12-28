@@ -1,6 +1,6 @@
 {
  "source": "Kalshi (kalshi.com)",
- "updated": "2026-12-28T02:44:58+00:00",
+ "updated": "2026-12-28T21:27:57+00:00",
  "control": {
   "Senate": {},
   "House": {}
@@ -19,11 +19,11 @@
   "ia-sen: no markets matched our candidates",
   "ks-sen: no markets matched our candidates",
   "mi-sen: no markets matched our candidates",
-  "ne-sen: no markets matched our candidates",
+  "ne-sen (SENATENE-26): HTTP Error 429: Too Many Requests",
   "nh-sen: no markets matched our candidates",
-  "nc-sen: no markets matched our candidates",
+  "nc-sen (SENATENC-26): HTTP Error 429: Too Many Requests",
   "ga-sen: no markets matched our candidates",
-  "mn-sen: no markets matched our candidates",
+  "mn-sen (SENATEMN-26): HTTP Error 429: Too Many Requests",
   "fl-14: no markets matched our candidates",
   "oh-07 (KXHOUSERACE-OH07-26): HTTP Error 429: Too Many Requests",
   "mo-06: no markets matched our candidates"
