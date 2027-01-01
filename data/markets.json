@@ -1,23 +1,19 @@
 {
  "source": "Kalshi (kalshi.com)",
- "updated": "2027-01-01T03:40:09+00:00",
+ "updated": "2027-01-01T18:50:08+00:00",
  "control": {
   "Senate": {},
   "House": {}
  },
- "races": {
-  "ak-sen": {
-   "Mary Peltola": 100,
-   "Dan Sullivan": 0
-  }
- },
+ "races": {},
  "problems": [
   "tx-sen: no markets matched our candidates",
   "me-sen: no markets matched our candidates",
   "oh-sen: no markets matched our candidates",
   "sc-sen: no markets matched our candidates",
-  "ia-sen: no markets matched our candidates",
+  "ia-sen (SENATEIA-26): HTTP Error 429: Too Many Requests",
   "ks-sen: no markets matched our candidates",
+  "ak-sen (SENATEAK-26): HTTP Error 429: Too Many Requests",
   "mi-sen: no markets matched our candidates",
   "ne-sen (SENATENE-26): HTTP Error 429: Too Many Requests",
   "nh-sen: no markets matched our candidates",
@@ -25,7 +21,7 @@
   "ga-sen: no markets matched our candidates",
   "mn-sen (SENATEMN-26): HTTP Error 429: Too Many Requests",
   "fl-14: no markets matched our candidates",
-  "oh-07: no markets matched our candidates",
-  "mo-06 (KXHOUSERACE-MO06-26): HTTP Error 429: Too Many Requests"
+  "oh-07 (KXHOUSERACE-OH07-26): HTTP Error 429: Too Many Requests",
+  "mo-06: no markets matched our candidates"
  ]
 }
