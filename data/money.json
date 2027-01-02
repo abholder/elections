@@ -1,8 +1,98 @@
 {
   "source": "Federal Election Commission (api.open.fec.gov)",
   "cycle": 2026,
-  "updated": "2027-01-01T18:50:07+00:00",
+  "updated": "2027-01-02T03:15:08+00:00",
   "candidates": {
+    "fl-14|Kathy Castor": {
+      "fec_id": "H6FL11126",
+      "fec_name": "CASTOR, KATHY",
+      "raised": 5538809.02,
+      "spent": 5600767.11,
+      "cash_on_hand": 164771.78,
+      "through": "2026-11-23",
+      "fetched_at": "2027-01-02T03:14:48+00:00"
+    },
+    "fl-14|Mike Beltran": {
+      "fec_id": "H6FL14237",
+      "fec_name": "BELTRAN, MIKE",
+      "raised": 3162318.05,
+      "spent": 1568687.33,
+      "cash_on_hand": 1593630.72,
+      "through": "2026-11-23",
+      "fetched_at": "2027-01-02T03:14:48+00:00"
+    },
+    "mi-10|Christina Hines": {
+      "fec_id": "H6MI10276",
+      "fec_name": "HINES, CHRISTINA",
+      "raised": 4807874.6,
+      "spent": 4719063.75,
+      "cash_on_hand": 88810.85,
+      "through": "2026-11-23",
+      "fetched_at": "2027-01-02T03:14:49+00:00"
+    },
+    "sc-sen|Annie Andrews": {
+      "fec_id": "S6SC04239",
+      "fec_name": "ANDREWS, ANNIE",
+      "raised": 30420493.68,
+      "spent": 30227256.14,
+      "cash_on_hand": 193237.54,
+      "through": "2026-11-23",
+      "fetched_at": "2027-01-02T03:14:49+00:00"
+    },
+    "mi-10|Michael Bouchard": {
+      "fec_id": "H6MI10359",
+      "fec_name": "BOUCHARD, MICHAEL",
+      "raised": 3317914.41,
+      "spent": 3174706.7,
+      "cash_on_hand": 143207.71,
+      "through": "2026-11-23",
+      "fetched_at": "2027-01-02T03:14:50+00:00"
+    },
+    "ny-17|Cait Conley": {
+      "fec_id": "H6NY17171",
+      "fec_name": "CONLEY, CAIT",
+      "raised": 12062498.6,
+      "spent": 11921772.92,
+      "cash_on_hand": 140725.68,
+      "through": "2026-11-23",
+      "fetched_at": "2027-01-02T03:14:50+00:00"
+    },
+    "sc-sen|Darline Graham": {
+      "fec_id": "S6SC04437",
+      "fec_name": "GRAHAM, DARLINE",
+      "raised": 3177680.4,
+      "spent": 3008518.46,
+      "cash_on_hand": 169161.94,
+      "through": "2026-11-23",
+      "fetched_at": "2027-01-02T03:14:51+00:00"
+    },
+    "ny-17|Mike Lawler": {
+      "fec_id": "H2NY17162",
+      "fec_name": "LAWLER, MICHAEL VINCENT",
+      "raised": 11145981.43,
+      "spent": 10838114.11,
+      "cash_on_hand": 477235.84,
+      "through": "2026-11-23",
+      "fetched_at": "2027-01-02T03:14:51+00:00"
+    },
+    "sc-sen|Kasie Whitener": {
+      "fec_id": "S6SC04247",
+      "fec_name": "WHITENER, KASIE DR.",
+      "raised": 27614.81,
+      "spent": 21833.35,
+      "cash_on_hand": 5781.46,
+      "through": "2026-10-14",
+      "fetched_at": "2027-01-02T03:14:52+00:00"
+    },
+    "oh-07|Brian Poindexter": {
+      "fec_id": "H6OH07168",
+      "fec_name": "POINDEXTER, BRIAN",
+      "raised": 4310089.78,
+      "spent": 4248809.19,
+      "cash_on_hand": 61280.59,
+      "through": "2026-11-23",
+      "fetched_at": "2027-01-02T03:14:53+00:00"
+    },
     "nh-sen|John E. Sununu": {
       "fec_id": "S6NH00208",
       "fec_name": "SUNUNU, JOHN E",
@@ -368,96 +458,6 @@
       "cash_on_hand": 790141.77,
       "through": "2026-11-23",
       "fetched_at": "2026-12-31T03:31:50+00:00"
-    },
-    "fl-14|Kathy Castor": {
-      "fec_id": "H6FL11126",
-      "fec_name": "CASTOR, KATHY",
-      "raised": 5538809.02,
-      "spent": 5600767.11,
-      "cash_on_hand": 164771.78,
-      "through": "2026-11-23",
-      "fetched_at": "2026-12-30T23:04:57+00:00"
-    },
-    "fl-14|Mike Beltran": {
-      "fec_id": "H6FL14237",
-      "fec_name": "BELTRAN, MIKE",
-      "raised": 3162318.05,
-      "spent": 1568687.33,
-      "cash_on_hand": 1593630.72,
-      "through": "2026-11-23",
-      "fetched_at": "2026-12-30T23:04:58+00:00"
-    },
-    "mi-10|Christina Hines": {
-      "fec_id": "H6MI10276",
-      "fec_name": "HINES, CHRISTINA",
-      "raised": 4807874.6,
-      "spent": 4719063.75,
-      "cash_on_hand": 88810.85,
-      "through": "2026-11-23",
-      "fetched_at": "2026-12-30T23:04:58+00:00"
-    },
-    "sc-sen|Annie Andrews": {
-      "fec_id": "S6SC04239",
-      "fec_name": "ANDREWS, ANNIE",
-      "raised": 30420493.68,
-      "spent": 30227256.14,
-      "cash_on_hand": 193237.54,
-      "through": "2026-11-23",
-      "fetched_at": "2026-12-30T23:04:59+00:00"
-    },
-    "mi-10|Michael Bouchard": {
-      "fec_id": "H6MI10359",
-      "fec_name": "BOUCHARD, MICHAEL",
-      "raised": 3317914.41,
-      "spent": 3174706.7,
-      "cash_on_hand": 143207.71,
-      "through": "2026-11-23",
-      "fetched_at": "2026-12-30T23:05:00+00:00"
-    },
-    "ny-17|Cait Conley": {
-      "fec_id": "H6NY17171",
-      "fec_name": "CONLEY, CAIT",
-      "raised": 12062498.6,
-      "spent": 11921772.92,
-      "cash_on_hand": 140725.68,
-      "through": "2026-11-23",
-      "fetched_at": "2026-12-30T23:05:01+00:00"
-    },
-    "ny-17|Mike Lawler": {
-      "fec_id": "H2NY17162",
-      "fec_name": "LAWLER, MICHAEL VINCENT",
-      "raised": 11145981.43,
-      "spent": 10838114.11,
-      "cash_on_hand": 477235.84,
-      "through": "2026-11-23",
-      "fetched_at": "2026-12-30T23:05:02+00:00"
-    },
-    "sc-sen|Darline Graham": {
-      "fec_id": "S6SC04437",
-      "fec_name": "GRAHAM, DARLINE",
-      "raised": 3177680.4,
-      "spent": 3008518.46,
-      "cash_on_hand": 169161.94,
-      "through": "2026-11-23",
-      "fetched_at": "2026-12-30T23:05:02+00:00"
-    },
-    "sc-sen|Kasie Whitener": {
-      "fec_id": "S6SC04247",
-      "fec_name": "WHITENER, KASIE DR.",
-      "raised": 27614.81,
-      "spent": 21833.35,
-      "cash_on_hand": 5781.46,
-      "through": "2026-10-14",
-      "fetched_at": "2026-12-30T23:05:03+00:00"
-    },
-    "oh-07|Brian Poindexter": {
-      "fec_id": "H6OH07168",
-      "fec_name": "POINDEXTER, BRIAN",
-      "raised": 4310089.78,
-      "spent": 4248809.19,
-      "cash_on_hand": 61280.59,
-      "through": "2026-11-23",
-      "fetched_at": "2026-12-30T23:05:04+00:00"
     },
     "oh-07|Max Miller": {
       "fec_id": "H2OH16051",
